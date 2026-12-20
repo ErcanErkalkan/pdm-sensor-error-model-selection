@@ -1,0 +1,6 @@
+{
+  "plain_clean": "plain_RF",
+  "plain_minimax": "plain_RF",
+  "aug_clean": "aug_LGBM",
+  "aug_minimax": "aug_XGB"
+}

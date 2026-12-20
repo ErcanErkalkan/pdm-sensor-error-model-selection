@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Large downloaded raw archives & transient caches (recreated by build.py)
+data/MetroPT3(AirCompressor).csv
+data/hyd.zip
+data/source.pkl
+data/download.zip
+
+# LaTeX build intermediates & compiled PDF
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.spl
+paper/*.xdv
+paper/*.fls
+paper/*.fdb_latexmk
+paper/main_measurement.pdf
+
+# OS
+.DS_Store
+Thumbs.db

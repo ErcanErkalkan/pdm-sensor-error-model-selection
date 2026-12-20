@@ -1,0 +1,116 @@
+\section{Results}
+\subsection{From validation to the next air leak}
+Clean and minimax selection among plain models are denoted by PC and PM. AC and AM apply the same rules to augmented models. Across the 17 splits, verification found no shared records between roles within a split. The 170 candidate fits produced 20,090 primary metric records before aggregation. The four policies use the same pool to calculate regret.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Clean performance of plain models on the two forward test windows. Recall and false-positive rate (FPR) use validation thresholds. AP, Brier score and ECE use the primary probability mapping.}\label{tab:clean}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Test & Model & MCC & Recall & FPR & AP & Brier & ECE\\
+\midrule
+\tableinput{clean_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+
+PC selected XGB for F3. It identified 17,044 of 17,315 positive records with 102 false positives. Its MCC of 0.9844 was 0.0051 below CAT, the best of the ten candidates. PC selected CAT for F4. It identified 189 of 1,622 positives and produced 120 false positives. Despite a ROC area of 0.898 and the highest AP among plain models in Table~\ref{tab:clean}, its MCC was 0.2520. Augmented RF attained 0.4778, leaving clean regret of 0.2259. F4 therefore exposes a weakness before any sensor error is added.
+
+In the longer clean follow-up, XGB retained an MCC of 0.985 over 64,662 F3 records. On 608,823 F4 follow-up records, CAT retained the 189 true positives and accumulated 2,227 false positives. Precision fell from 0.612 to 0.078 and MCC to 0.093. The overall ECE of 0.0022 in this longer interval coexisted with poor detection. The large number of negative records gives them most of the weight in this statistic. Consecutive flags may belong to one episode, so the counts cannot be interpreted as service calls.
+
+\subsection{Direction, severity and the available alternatives}
+Figure~\ref{fig:offset} shows the effect of changing the sign of an offset. At $-0.5\sigma_j$ on all analogue channels in F3, XGB obtained an MCC of $-0.003$, while augmented LR attained 0.972. At $+0.5\sigma_j$, XGB attained 0.994. Increasing the positive offset to $2\sigma_j$ reduced its score to 0.166. In F4, both smaller positive offsets improved CAT's score relative to its low clean baseline. The simulated change can move observations across a threshold in either direction. An improvement under an imposed error provides no evidence that an instrument should be adjusted by that amount.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{offset.pdf}
+\caption{MCC at signed global offsets. The selected model is fixed by PC. The best available model can change at each point. Zero indicates clean input. Lines join evaluated levels.}\label{fig:offset}
+\end{figure}
+
+Across the three noise levels, median regret was 0.355 in F3 and 0.081 in F4. Subtracting clean regret gives excess regret of 0.350 and $-0.145$, respectively. At the highest level in F4, CAT had zero regret even though its median MCC was only 0.221. The best available score had fallen from 0.478 to 0.221. Median rank correlations under noise were 0.4 and 0.6. All six correlations were positive. Across five draws at the highest noise level, MCC ranged from 0.587 to 0.594 in F3 and from 0.216 to 0.235 in F4. These ranges reflect noise realizations conditional on the fitted models. Figure~\ref{fig:regret} illustrates how family medians can hide failures at a particular setting.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{regret.pdf}
+\caption{Median and maximum selection regret in selected stress families under PC. Missing denotes independent entry loss. Outage denotes complete loss of one channel. The dashed line marks 0.02. The maximum is taken over conditions after reduction over repetitions.}\label{fig:regret}
+\end{figure}
+
+\subsection{Channel-specific effects}
+Two experiments in F3 distinguish shared failure from an avoidable loss. When DV pressure was replaced by its fitting median, XGB predicted no positives and no candidate exceeded zero MCC. With H1 shifted by $-0.266$ bar, XGB again predicted no positives, yet CAT achieved 0.989. The ECE of XGB increased by 0.183. The opposite H1 shift preserved an MCC of 0.983. Complete H1 loss gave an XGB score of $-0.024$ and regret of 1.009. Differences can exceed one because MCC can be negative.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Individual channel changes in physical units. The two MCC columns give PC performance at $-d_j$ and $+d_j$. The last column gives the larger of the two regrets. Values are rounded after scoring.}\label{tab:channels}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Test & Channel & Unit & $\sigma_j$ & $d_j$ & MCC$-$ & MCC$+$ & Max $R$\\
+\midrule
+\tableinput{channel_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{channels.pdf}
+\caption{Clean MCC minus perturbed MCC for each sign of the empirical increment in Table~\ref{tab:channels}. The horizontal scales differ. A negative value indicates a higher score after perturbation.}\label{fig:channels}
+\end{figure}
+
+H1 was less decisive for CAT in F4. Reducing oil temperature by $2.925\,^{\circ}$C gave an MCC of 0.120 and regret of 0.549. A positive motor-current offset increased MCC to 0.600 (Figure~\ref{fig:channels}). The same channel cannot be assigned a single priority across these two events. Because $d_j$ reflects 120\,s operating increments outside labelled leaks, its magnitude relative to $\sigma_j$ varies markedly across channels (for example, $3.697\,\mathrm{A} \approx 1.64\,\sigma_j$ for motor current during compressor switching versus $0.004\,\mathrm{bar} \approx 0.010\,\sigma_j$ for DV pressure and $0.014\,\mathrm{bar} \approx 0.005\,\sigma_j$ for TP2 in F4); channel responses at $\pm d_j$ should therefore be interpreted jointly with the physical scale ratio $d_j/\sigma_j$ in Table~\ref{tab:channels}.
+
+In F3, extending missing blocks from ten minutes to six hours reduced median MCC from 0.984 to 0.948. The corresponding fixed-value tests reduced it from 0.982 to 0.894. In F4 the six-hour values were 0.228 and 0.243. Of the 70 six-hour missing blocks per event (14 channels across five realizations), 19 intersected a labelled leak in F3 and only four did so in F4. Duration alone does not specify exposure. Under independent entry loss, native missing-value routing changed XGB's median paired score relative to median filling by $+0.062$ in F3 and $-0.086$ in F4. Missing-value handling is therefore another part of the decision pipeline.
+
+\subsection{Selection under multiple disturbances}
+In F3, PM selected CAT and reduced median regret under noise to 0.002. Under positive offsets its median regret increased from 0.002 to 0.624. Both plain rules chose CAT in F4, producing identical outcomes. Figure~\ref{fig:policies} compares these rules with the augmented candidates.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.95\linewidth]{policies.pdf}
+\caption{Median regret by policy and family. Columns show plain clean (PC), plain minimax (PM), augmented clean (AC) and augmented minimax (AM) selection. Darker cells indicate greater regret.}\label{fig:policies}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Number of the 90 perturbed settings per event with regret strictly below each tolerance. The final column is the smallest selected MCC across those settings.}\label{tab:margin}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Test & Rule & Model & 0.01 & 0.02 & 0.05 & 0.10 & Min MCC\\
+\midrule
+\tableinput{margin_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+
+AM came within 0.02 of the best candidate in 73 F3 settings but in only one F4 setting. Widening the tolerance to 0.10 increased the latter count to three (Table~\ref{tab:margin}). No rule avoided a negative minimum. Counts weight the many single-channel tests more heavily than families with only three levels. They describe the grid and do not represent expected frequencies in service.
+
+\subsection{Secondary comparisons}
+The median clean PC score on the randomly split railway derivative was 0.994 (range 0.992--0.994). Of 29,607 positive test records across the five folds, 24,788 (83.72\%) lay within 15~s of a fitting record and 29,605 within 60~s. No forward test record was within a day of a fitting record. Median rank correlations were negative for both global offset directions and noise (Table~\ref{tab:secondary}). None of the 15 fold--level combinations for noise had regret below 0.02. Differences from the chronological tests encompass sampling, prevalence, temporal proximity and the available training history. Their separate contributions cannot be identified from this comparison.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Secondary PC comparisons. Railway refers to the balanced derivative. Medians cover split--level combinations. The fraction gives defined rank correlations over all combinations. $\Delta$ECE is the paired change from clean.}\label{tab:secondary}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Design & Input & MCC & $R$ & $\tau_b$ & Defined & $\Delta$ECE\\
+\midrule
+\tableinput{comp_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+
+The rig yielded a clean median MCC of 0.989 (0.959--0.994). Under noise it fell to 0.406. Under global positive offsets five of 15 rankings were undefined because models tied. AI4I had a lower clean median of 0.718 (0.651--0.764), yet retained a median rank correlation of 0.8 under noise. Ranking stability can accompany substantial absolute losses.
+
+\subsection{Distinguishing score reversal from threshold sensitivity}
+In the historical F3 rotation, the LR sigmoid fitted using F4 had slope $-0.24745$. ROC area changed from 0.99239 to 0.00761, MCC from 0.956 to $-0.085$ and ECE from 0.028 to 0.836. The decreasing map reverses pairwise order except for ties. Stronger regularization left the sign unchanged. Isotonic regression gave an MCC of 0.960 with ECE of 0.178. The anomaly can thus be localized to the mapping stage. All 170 revised primary slopes were positive.
+
+Positive slopes leave a second issue. In F3 the raw XGB Brier score of 0.0034 rose to 0.0299 after sigmoid mapping. In F4 raw and mapped CAT had the same ROC area to three decimals but very different MCCs. A post hoc check repeated threshold selection using every distinct validation score as a possible cutoff, with the same tie rule. Table~\ref{tab:gridcheck} shows that the two increasing score scales then gave the same decisions in aggregate. The higher raw test score on the original grid was sensitive to the available cutoffs. It would be optimistic to select that grid after inspecting F4.
+
+\begin{table}[htbp]
+\centering\small
+\caption{F4 plain CAT sensitivity. Calibration used earlier records and threshold selection used F3. Each row reports the score at its own validation optimum.}\label{tab:gridcheck}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Score & Search & Threshold & Validation MCC & Test MCC\\
+\midrule
+Raw & Grid & 0.000252 & 0.971221 & 0.670144\\
+Sigmoid & Grid & 0.039697 & 0.977578 & 0.251974\\
+Raw & Observed & 0.000541 & 0.977653 & 0.158195\\
+Sigmoid & Observed & 0.041445 & 0.977653 & 0.158195\\
+\bottomrule
+\end{tabular}
+\end{table}

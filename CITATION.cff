@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, protocol, or reproducibility archive, please cite it as below."
+title: "How sensor errors affect model selection for fault-state classification across operating conditions — Reproducibility Package"
+type: software
+version: "4.1.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/ErcanErkalkan/pdm-sensor-error-model-selection"
+authors:
+  - family-names: "Erkalkan"
+    given-names: "Ercan"
+    orcid: "https://orcid.org/0000-0001-9259-7112"
+    affiliation: "Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye"
+    email: "ercan.erkalkan@marmara.edu.tr"
+keywords:
+  - sensor degradation
+  - fault classification
+  - model selection
+  - selection regret
+  - probability calibration
+  - predictive maintenance
+  - MetroPT-3
+  - measurement reliability

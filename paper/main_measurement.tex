@@ -1,0 +1,45 @@
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setlength{\belowcaptionskip}{4pt}
+\usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,url,microtype}
+\usepackage[hidelinks,pdfusetitle=false]{hyperref}
+\hypersetup{pdftitle={How sensor errors affect model selection for fault-state classification across operating conditions},pdfauthor={Ercan Erkalkan}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.16}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{4pt}
+\journal{Measurement}
+\makeatletter\let\ps@pprintTitle\ps@plain\makeatother
+\makeatletter\newcommand{\tableinput}[1]{\@@input #1.tex }\makeatother
+\begin{document}
+\begin{frontmatter}
+\title{How sensor errors affect model selection for fault-state classification across operating conditions}
+\author[marmara]{Ercan Erkalkan\corref{cor1}}
+\cortext[cor1]{Corresponding author. ORCID 0000-0001-9259-7112.}
+\ead{ercan.erkalkan@marmara.edu.tr}
+\affiliation[marmara]{organization={Vocational School of Technical Sciences, Marmara University},city={Istanbul},country={T\"urkiye}}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\begin{keyword}
+Sensor degradation \sep Fault classification \sep Selection regret \sep Probability calibration \sep Measurement reliability
+\end{keyword}
+\end{frontmatter}
+\input{methods}
+\input{results}
+\input{discussion}
+\section*{CRediT authorship contribution statement}
+\textbf{Ercan Erkalkan} contributed to conceptualization, methodology, software, validation, formal analysis, investigation, data curation, visualization, writing the original draft and revision.
+\section*{Declaration of competing interest}
+The author declares no known competing financial interests or personal relationships that could have influenced this work.
+\section*{Funding}
+This research received no specific grant from funding agencies in the public, commercial or not-for-profit sectors.
+\section*{Declaration of generative AI and AI-assisted technologies}
+During the preparation of this work, the author used generative AI-assisted tools (OpenAI ChatGPT and Codex) to assist with code revision, verification scripting, LaTeX formatting, and language editing. All experimental computations, statistical aggregations, tables, and matplotlib figures were generated deterministically by Python scripts executed on the released datasets and verified through an independent clean-directory rerun. After using these tools, the author reviewed, validated, and edited all methods, code, numerical outputs, references, and text, and takes full responsibility for the content of the published article.
+\section*{Data and code availability}
+The source datasets are available through UCI \cite{uci_metropt,uci_ai4i,hyd}. The accompanying reproducibility package contains a retrieval and processing script, input checksums, the row mapping for the balanced derivative, partition checks, model settings, results by realization, and scripts that regenerate tables and figures. The package distinguishes the earlier diagnostic from the revised evaluation.
+\raggedright
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

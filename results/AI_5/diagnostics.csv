@@ -1,0 +1,51 @@
+candidate,channel,scaled_coef,ratio,importance
+plain_LR,Air temperature [K],1.8713767210598,0.6893000738922064,
+plain_LR,Process temperature [K],-1.2977472334572004,0.6893000738922064,
+plain_LR,Rotational speed [rpm],1.7132371343262862,0.6893000738922064,
+plain_LR,Torque [Nm],2.525286559453584,0.6893000738922064,
+plain_LR,Tool wear [min],0.9460539422658664,0.6893000738922064,
+plain_RF,Air temperature [K],,,0.10462264475436692
+plain_RF,Process temperature [K],,,0.07062086392708507
+plain_RF,Rotational speed [rpm],,,0.32741893803079547
+plain_RF,Torque [Nm],,,0.289681996618143
+plain_RF,Tool wear [min],,,0.18954848676661853
+plain_XGB,Air temperature [K],,,0.1166747659444809
+plain_XGB,Process temperature [K],,,0.07077933847904205
+plain_XGB,Rotational speed [rpm],,,0.30067604780197144
+plain_XGB,Torque [Nm],,,0.21701060235500336
+plain_XGB,Tool wear [min],,,0.20125000178813934
+plain_LGBM,Air temperature [K],,,1233.0
+plain_LGBM,Process temperature [K],,,1147.0
+plain_LGBM,Rotational speed [rpm],,,1613.0
+plain_LGBM,Torque [Nm],,,1789.0
+plain_LGBM,Tool wear [min],,,1547.0
+plain_CAT,Air temperature [K],,,16.3350284620866
+plain_CAT,Process temperature [K],,,7.842744709492043
+plain_CAT,Rotational speed [rpm],,,25.55765314294203
+plain_CAT,Torque [Nm],,,25.477896024304044
+plain_CAT,Tool wear [min],,,18.84953961742309
+aug_LR,Air temperature [K],1.1639310364040365,0.7931487736942123,
+aug_LR,Process temperature [K],-0.6049562815503062,0.7931487736942123,
+aug_LR,Rotational speed [rpm],1.3082151662278205,0.7931487736942123,
+aug_LR,Torque [Nm],2.0261797795934178,0.7931487736942123,
+aug_LR,Tool wear [min],0.7459098570968473,0.7931487736942123,
+aug_RF,Air temperature [K],,,0.1187210472160877
+aug_RF,Process temperature [K],,,0.08257002077231668
+aug_RF,Rotational speed [rpm],,,0.2897676138837744
+aug_RF,Torque [Nm],,,0.308224299349454
+aug_RF,Tool wear [min],,,0.18150570484450168
+aug_XGB,Air temperature [K],,,0.12113722413778305
+aug_XGB,Process temperature [K],,,0.07284098118543625
+aug_XGB,Rotational speed [rpm],,,0.29507723450660706
+aug_XGB,Torque [Nm],,,0.21232670545578003
+aug_XGB,Tool wear [min],,,0.19928836822509766
+aug_LGBM,Air temperature [K],,,1540.0
+aug_LGBM,Process temperature [K],,,1221.0
+aug_LGBM,Rotational speed [rpm],,,1521.0
+aug_LGBM,Torque [Nm],,,1586.0
+aug_LGBM,Tool wear [min],,,1354.0
+aug_CAT,Air temperature [K],,,15.377387944075243
+aug_CAT,Process temperature [K],,,8.568655185408264
+aug_CAT,Rotational speed [rpm],,,21.085749646759865
+aug_CAT,Torque [Nm],,,28.847896035146587
+aug_CAT,Tool wear [min],,,18.49350191025058

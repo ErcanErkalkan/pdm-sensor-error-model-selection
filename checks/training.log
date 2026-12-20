@@ -1,0 +1,63 @@
+Source rows 1516948 positive 29954 secondary rows verified 59445
+2205 144 984
+start BAL 3
+start BAL 4
+start BAL 1
+start TIME 3
+start TIME 4
+start BAL 2
+locked BAL 4 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_LR', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_LR'}
+locked BAL 2 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_CAT', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_LR'}
+locked BAL 3 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_LR', 'aug_clean': 'aug_RF', 'aug_minimax': 'aug_RF'}
+locked BAL 1 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_LR', 'aug_clean': 'aug_RF', 'aug_minimax': 'aug_LR'}
+locked TIME 3 {'plain_clean': 'plain_XGB', 'plain_minimax': 'plain_CAT', 'aug_clean': 'aug_RF', 'aug_minimax': 'aug_XGB'}
+finished BAL 4 1180
+finished BAL 2 1180
+locked TIME 4 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_CAT', 'aug_clean': 'aug_LR', 'aug_minimax': 'aug_CAT'}
+start BAL 5
+start AI 1
+finished BAL 3 1180
+start AI 2
+finished BAL 1 1180
+start AI 3
+locked AI 1 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_RF', 'aug_clean': 'aug_CAT', 'aug_minimax': 'aug_CAT'}
+locked AI 2 {'plain_clean': 'plain_XGB', 'plain_minimax': 'plain_RF', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_XGB'}
+locked AI 3 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_RF', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_RF'}
+finished AI 1 860
+start AI 4
+finished AI 2 860
+start AI 5
+finished AI 3 860
+start RIG 1
+locked RIG 1 {'plain_clean': 'plain_LR', 'plain_minimax': 'plain_XGB', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_LGBM'}
+locked AI 4 {'plain_clean': 'plain_LGBM', 'plain_minimax': 'plain_CAT', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_LGBM'}
+locked AI 5 {'plain_clean': 'plain_RF', 'plain_minimax': 'plain_RF', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_XGB'}
+finished RIG 1 1310
+start RIG 2
+finished AI 4 860
+locked RIG 2 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_RF', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_RF'}
+start RIG 3
+finished AI 5 860
+start RIG 4
+locked RIG 3 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_XGB', 'aug_clean': 'aug_CAT', 'aug_minimax': 'aug_CAT'}
+finished RIG 2 1310
+start RIG 5
+locked RIG 4 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_LR', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_CAT'}
+finished RIG 3 1310
+locked RIG 5 {'plain_clean': 'plain_CAT', 'plain_minimax': 'plain_LGBM', 'aug_clean': 'aug_CAT', 'aug_minimax': 'aug_LGBM'}
+finished RIG 4 1310
+finished RIG 5 1310
+locked BAL 5 {'plain_clean': 'plain_XGB', 'plain_minimax': 'plain_LR', 'aug_clean': 'aug_LGBM', 'aug_minimax': 'aug_LR'}
+finished BAL 5 1180
+finished TIME 4 1670
+finished TIME 3 1670
+     method threshold_rule  threshold   val_mcc       mcc       auc
+72      raw           grid   0.000252  0.971221  0.670144  0.897845
+73      raw       observed   0.000541  0.977653  0.158195  0.897845
+74    platt           grid   0.039697  0.977578  0.251974  0.897845
+75    platt       observed   0.041445  0.977653  0.158195  0.897845
+76  regular           grid   0.039697  0.977613  0.191175  0.897845
+77  regular       observed   0.040639  0.977653  0.158195  0.897845
+78      iso           grid   0.333333  0.977613  0.192122  0.900762
+79      iso       observed   0.333333  0.977613  0.192122  0.900762
+{'threshold_rows': 80, 'status': 'PASS', 'splits': 17, 'raw_rows': 20090, 'decision_rows': 4788, 'candidate_conditions': 11970, 'calibration_rows': 25160, 'native_rows': 1740, 'nonpositive_fallback': 0, 'within_split_overlaps': 0, 'shared_test_rows_within_design': 0}

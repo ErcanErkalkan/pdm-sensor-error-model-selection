@@ -1,0 +1,26 @@
+{
+  "title": "How sensor errors affect model selection for fault-state classification across operating conditions — Reproducibility Package (V4.1)",
+  "upload_type": "software",
+  "description": "Complete deterministic reproducibility archive for the Measurement (Elsevier) manuscript 'How sensor errors affect model selection for fault-state classification across operating conditions'. Includes data provenance and SHA-256 verification scripts, 17 disjoint four-role splits across chronological MetroPT-3 (1,516,948 rows, forward tests F3 and F4), UCI Hydraulic Systems (2,205 cycles, 144 operating-setting groups), AI4I 2020, and a verified balanced MetroPT-3 derivative, per-realization result ledgers (20,090 primary rows, 4,788 paired decisions), verification checks (171/171 clean-directory byte-identical rerun), and V4.1 modular LaTeX sources with 5 vector figures.",
+  "creators": [
+    {
+      "name": "Erkalkan, Ercan",
+      "affiliation": "Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye",
+      "orcid": "0000-0001-9259-7112"
+    }
+  ],
+  "keywords": [
+    "sensor degradation",
+    "fault classification",
+    "model selection",
+    "selection regret",
+    "probability calibration",
+    "predictive maintenance",
+    "MetroPT-3",
+    "measurement reliability"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "v4.1.0",
+  "language": "eng"
+}

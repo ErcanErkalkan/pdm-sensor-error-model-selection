@@ -1,0 +1,1198 @@
+dataset,fold,family,level,channel,tau,defined
+TIME,3,bitflip,0.05,GLOBAL,0.19999999999999998,True
+TIME,3,bitflip,0.1,GLOBAL,-0.19999999999999998,True
+TIME,3,bitflip,0.2,GLOBAL,-0.19999999999999998,True
+TIME,3,block,600.0,GLOBAL,0.7999999999999999,True
+TIME,3,block,3600.0,GLOBAL,0.9999999999999999,True
+TIME,3,block,21600.0,GLOBAL,0.39999999999999997,True
+TIME,3,clean,0.0,GLOBAL,0.9999999999999999,True
+TIME,3,gain,-0.25,GLOBAL,0.6,True
+TIME,3,gain,-0.1,GLOBAL,0.6,True
+TIME,3,gain,0.1,GLOBAL,0.19999999999999998,True
+TIME,3,gain,0.25,GLOBAL,-0.10540925533894598,True
+TIME,3,increment,-1.0,DV_pressure,0.9999999999999999,True
+TIME,3,increment,-1.0,H1,0.19999999999999998,True
+TIME,3,increment,-1.0,Motor_current,0.19999999999999998,True
+TIME,3,increment,-1.0,Oil_temperature,0.6,True
+TIME,3,increment,-1.0,Reservoirs,0.9999999999999999,True
+TIME,3,increment,-1.0,TP2,0.9999999999999999,True
+TIME,3,increment,-1.0,TP3,0.6,True
+TIME,3,increment,1.0,DV_pressure,0.9999999999999999,True
+TIME,3,increment,1.0,H1,0.7999999999999999,True
+TIME,3,increment,1.0,Motor_current,0.0,True
+TIME,3,increment,1.0,Oil_temperature,0.9999999999999999,True
+TIME,3,increment,1.0,Reservoirs,0.7999999999999999,True
+TIME,3,increment,1.0,TP2,0.9999999999999999,True
+TIME,3,increment,1.0,TP3,0.7999999999999999,True
+TIME,3,mcar,0.1,GLOBAL,0.39999999999999997,True
+TIME,3,mcar,0.2,GLOBAL,0.7999999999999999,True
+TIME,3,mcar,0.3,GLOBAL,0.6,True
+TIME,3,mcar,0.4,GLOBAL,0.39999999999999997,True
+TIME,3,mixed,0.5,GLOBAL,0.10540925533894598,True
+TIME,3,mixed,1.0,GLOBAL,0.31622776601683794,True
+TIME,3,mixed,2.0,GLOBAL,0.6,True
+TIME,3,negative,0.5,GLOBAL,0.39999999999999997,True
+TIME,3,negative,1.0,GLOBAL,-0.31622776601683794,True
+TIME,3,negative,2.0,GLOBAL,,False
+TIME,3,noise,0.1,GLOBAL,0.39999999999999997,True
+TIME,3,noise,0.25,GLOBAL,0.6,True
+TIME,3,noise,0.5,GLOBAL,0.39999999999999997,True
+TIME,3,outage,1.0,COMP,0.6,True
+TIME,3,outage,1.0,Caudal_impulses,0.9999999999999999,True
+TIME,3,outage,1.0,DV_eletric,0.7999999999999999,True
+TIME,3,outage,1.0,DV_pressure,0.0,True
+TIME,3,outage,1.0,H1,0.0,True
+TIME,3,outage,1.0,MPG,0.6,True
+TIME,3,outage,1.0,Motor_current,0.39999999999999997,True
+TIME,3,outage,1.0,Oil_level,0.9999999999999999,True
+TIME,3,outage,1.0,Oil_temperature,0.0,True
+TIME,3,outage,1.0,Pressure_switch,0.9999999999999999,True
+TIME,3,outage,1.0,Reservoirs,0.7999999999999999,True
+TIME,3,outage,1.0,TP2,0.6,True
+TIME,3,outage,1.0,TP3,0.39999999999999997,True
+TIME,3,outage,1.0,Towers,0.7999999999999999,True
+TIME,3,paired,-1.0,Oil_temperature+DV_pressure,0.39999999999999997,True
+TIME,3,paired,1.0,Oil_temperature+DV_pressure,0.7999999999999999,True
+TIME,3,partial,-2.0,DV_pressure,0.0,True
+TIME,3,partial,-2.0,H1,0.0,True
+TIME,3,partial,-2.0,Motor_current,0.19999999999999998,True
+TIME,3,partial,-2.0,Oil_temperature,0.0,True
+TIME,3,partial,-2.0,Reservoirs,0.9999999999999999,True
+TIME,3,partial,-2.0,TP2,0.19999999999999998,True
+TIME,3,partial,-2.0,TP3,0.39999999999999997,True
+TIME,3,partial,-1.0,DV_pressure,0.6,True
+TIME,3,partial,-1.0,H1,0.0,True
+TIME,3,partial,-1.0,Motor_current,0.19999999999999998,True
+TIME,3,partial,-1.0,Oil_temperature,0.39999999999999997,True
+TIME,3,partial,-1.0,Reservoirs,0.9999999999999999,True
+TIME,3,partial,-1.0,TP2,0.7999999999999999,True
+TIME,3,partial,-1.0,TP3,0.6,True
+TIME,3,partial,1.0,DV_pressure,0.6,True
+TIME,3,partial,1.0,H1,0.6,True
+TIME,3,partial,1.0,Motor_current,0.0,True
+TIME,3,partial,1.0,Oil_temperature,0.9999999999999999,True
+TIME,3,partial,1.0,Reservoirs,0.7999999999999999,True
+TIME,3,partial,1.0,TP2,0.19999999999999998,True
+TIME,3,partial,1.0,TP3,0.7999999999999999,True
+TIME,3,partial,2.0,DV_pressure,0.39999999999999997,True
+TIME,3,partial,2.0,H1,0.6,True
+TIME,3,partial,2.0,Motor_current,0.0,True
+TIME,3,partial,2.0,Oil_temperature,0.6,True
+TIME,3,partial,2.0,Reservoirs,0.39999999999999997,True
+TIME,3,partial,2.0,TP2,0.19999999999999998,True
+TIME,3,partial,2.0,TP3,0.19999999999999998,True
+TIME,3,positive,0.5,GLOBAL,0.0,True
+TIME,3,positive,1.0,GLOBAL,0.0,True
+TIME,3,positive,2.0,GLOBAL,0.19999999999999998,True
+TIME,3,ramp,0.5,GLOBAL,0.0,True
+TIME,3,ramp,1.0,GLOBAL,0.19999999999999998,True
+TIME,3,ramp,2.0,GLOBAL,0.19999999999999998,True
+TIME,3,stuck,600.0,GLOBAL,0.9999999999999999,True
+TIME,3,stuck,3600.0,GLOBAL,0.6,True
+TIME,3,stuck,21600.0,GLOBAL,0.39999999999999997,True
+TIME,4,bitflip,0.05,GLOBAL,0.6,True
+TIME,4,bitflip,0.1,GLOBAL,0.6,True
+TIME,4,bitflip,0.2,GLOBAL,0.6,True
+TIME,4,block,600.0,GLOBAL,0.9999999999999999,True
+TIME,4,block,3600.0,GLOBAL,0.9999999999999999,True
+TIME,4,block,21600.0,GLOBAL,0.9999999999999999,True
+TIME,4,clean,0.0,GLOBAL,0.9999999999999999,True
+TIME,4,gain,-0.25,GLOBAL,0.6,True
+TIME,4,gain,-0.1,GLOBAL,0.6,True
+TIME,4,gain,0.1,GLOBAL,0.0,True
+TIME,4,gain,0.25,GLOBAL,0.39999999999999997,True
+TIME,4,increment,-1.0,DV_pressure,0.7999999999999999,True
+TIME,4,increment,-1.0,H1,0.19999999999999998,True
+TIME,4,increment,-1.0,Motor_current,0.19999999999999998,True
+TIME,4,increment,-1.0,Oil_temperature,0.6,True
+TIME,4,increment,-1.0,Reservoirs,0.9999999999999999,True
+TIME,4,increment,-1.0,TP2,0.7999999999999999,True
+TIME,4,increment,-1.0,TP3,0.39999999999999997,True
+TIME,4,increment,1.0,DV_pressure,0.9999999999999999,True
+TIME,4,increment,1.0,H1,0.39999999999999997,True
+TIME,4,increment,1.0,Motor_current,0.6,True
+TIME,4,increment,1.0,Oil_temperature,0.9999999999999999,True
+TIME,4,increment,1.0,Reservoirs,0.39999999999999997,True
+TIME,4,increment,1.0,TP2,0.9999999999999999,True
+TIME,4,increment,1.0,TP3,0.6,True
+TIME,4,mcar,0.1,GLOBAL,0.39999999999999997,True
+TIME,4,mcar,0.2,GLOBAL,0.6,True
+TIME,4,mcar,0.3,GLOBAL,0.6,True
+TIME,4,mcar,0.4,GLOBAL,0.39999999999999997,True
+TIME,4,mixed,0.5,GLOBAL,0.19999999999999998,True
+TIME,4,mixed,1.0,GLOBAL,0.39999999999999997,True
+TIME,4,mixed,2.0,GLOBAL,0.39999999999999997,True
+TIME,4,negative,0.5,GLOBAL,0.19999999999999998,True
+TIME,4,negative,1.0,GLOBAL,-0.19999999999999998,True
+TIME,4,negative,2.0,GLOBAL,0.0,True
+TIME,4,noise,0.1,GLOBAL,0.6,True
+TIME,4,noise,0.25,GLOBAL,0.6,True
+TIME,4,noise,0.5,GLOBAL,0.19999999999999998,True
+TIME,4,outage,1.0,COMP,0.39999999999999997,True
+TIME,4,outage,1.0,Caudal_impulses,0.9999999999999999,True
+TIME,4,outage,1.0,DV_eletric,0.0,True
+TIME,4,outage,1.0,DV_pressure,0.7999999999999999,True
+TIME,4,outage,1.0,H1,0.19999999999999998,True
+TIME,4,outage,1.0,MPG,0.7999999999999999,True
+TIME,4,outage,1.0,Motor_current,0.19999999999999998,True
+TIME,4,outage,1.0,Oil_level,0.9999999999999999,True
+TIME,4,outage,1.0,Oil_temperature,0.0,True
+TIME,4,outage,1.0,Pressure_switch,0.9999999999999999,True
+TIME,4,outage,1.0,Reservoirs,0.6,True
+TIME,4,outage,1.0,TP2,0.6,True
+TIME,4,outage,1.0,TP3,0.7999999999999999,True
+TIME,4,outage,1.0,Towers,0.7999999999999999,True
+TIME,4,paired,-1.0,Oil_temperature+DV_pressure,0.6,True
+TIME,4,paired,1.0,Oil_temperature+DV_pressure,0.7999999999999999,True
+TIME,4,partial,-2.0,DV_pressure,0.7999999999999999,True
+TIME,4,partial,-2.0,H1,0.19999999999999998,True
+TIME,4,partial,-2.0,Motor_current,0.39999999999999997,True
+TIME,4,partial,-2.0,Oil_temperature,0.0,True
+TIME,4,partial,-2.0,Reservoirs,0.9999999999999999,True
+TIME,4,partial,-2.0,TP2,0.6,True
+TIME,4,partial,-2.0,TP3,0.39999999999999997,True
+TIME,4,partial,-1.0,DV_pressure,0.7999999999999999,True
+TIME,4,partial,-1.0,H1,0.19999999999999998,True
+TIME,4,partial,-1.0,Motor_current,0.39999999999999997,True
+TIME,4,partial,-1.0,Oil_temperature,0.6,True
+TIME,4,partial,-1.0,Reservoirs,0.9999999999999999,True
+TIME,4,partial,-1.0,TP2,0.6,True
+TIME,4,partial,-1.0,TP3,0.19999999999999998,True
+TIME,4,partial,1.0,DV_pressure,0.7999999999999999,True
+TIME,4,partial,1.0,H1,0.39999999999999997,True
+TIME,4,partial,1.0,Motor_current,0.7999999999999999,True
+TIME,4,partial,1.0,Oil_temperature,0.9999999999999999,True
+TIME,4,partial,1.0,Reservoirs,0.19999999999999998,True
+TIME,4,partial,1.0,TP2,0.39999999999999997,True
+TIME,4,partial,1.0,TP3,0.6,True
+TIME,4,partial,2.0,DV_pressure,0.7999999999999999,True
+TIME,4,partial,2.0,H1,0.39999999999999997,True
+TIME,4,partial,2.0,Motor_current,0.6,True
+TIME,4,partial,2.0,Oil_temperature,0.7999999999999999,True
+TIME,4,partial,2.0,Reservoirs,0.39999999999999997,True
+TIME,4,partial,2.0,TP2,0.6,True
+TIME,4,partial,2.0,TP3,0.6,True
+TIME,4,positive,0.5,GLOBAL,0.39999999999999997,True
+TIME,4,positive,1.0,GLOBAL,0.39999999999999997,True
+TIME,4,positive,2.0,GLOBAL,0.19999999999999998,True
+TIME,4,ramp,0.5,GLOBAL,0.39999999999999997,True
+TIME,4,ramp,1.0,GLOBAL,0.39999999999999997,True
+TIME,4,ramp,2.0,GLOBAL,0.39999999999999997,True
+TIME,4,stuck,600.0,GLOBAL,0.9999999999999999,True
+TIME,4,stuck,3600.0,GLOBAL,0.9999999999999999,True
+TIME,4,stuck,21600.0,GLOBAL,0.9999999999999999,True
+BAL,1,bitflip,0.05,GLOBAL,0.7999999999999999,True
+BAL,1,bitflip,0.1,GLOBAL,0.6,True
+BAL,1,bitflip,0.2,GLOBAL,0.6,True
+BAL,1,clean,0.0,GLOBAL,0.9999999999999999,True
+BAL,1,gain,-0.25,GLOBAL,0.0,True
+BAL,1,gain,-0.1,GLOBAL,0.19999999999999998,True
+BAL,1,gain,0.1,GLOBAL,0.0,True
+BAL,1,gain,0.25,GLOBAL,-0.19999999999999998,True
+BAL,1,mcar,0.1,GLOBAL,0.39999999999999997,True
+BAL,1,mcar,0.2,GLOBAL,0.39999999999999997,True
+BAL,1,mcar,0.3,GLOBAL,0.6,True
+BAL,1,mcar,0.4,GLOBAL,0.6,True
+BAL,1,mixed,0.5,GLOBAL,-0.19999999999999998,True
+BAL,1,mixed,1.0,GLOBAL,0.0,True
+BAL,1,mixed,2.0,GLOBAL,-0.6324555320336759,True
+BAL,1,negative,0.5,GLOBAL,-0.19999999999999998,True
+BAL,1,negative,1.0,GLOBAL,-0.31622776601683794,True
+BAL,1,negative,2.0,GLOBAL,-0.6324555320336759,True
+BAL,1,noise,0.1,GLOBAL,-0.19999999999999998,True
+BAL,1,noise,0.25,GLOBAL,-0.19999999999999998,True
+BAL,1,noise,0.5,GLOBAL,-0.19999999999999998,True
+BAL,1,outage,1.0,COMP,0.6,True
+BAL,1,outage,1.0,Caudal_impulses,0.9999999999999999,True
+BAL,1,outage,1.0,DV_eletric,0.7999999999999999,True
+BAL,1,outage,1.0,DV_pressure,0.19999999999999998,True
+BAL,1,outage,1.0,H1,-0.39999999999999997,True
+BAL,1,outage,1.0,MPG,0.9999999999999999,True
+BAL,1,outage,1.0,Motor_current,0.6,True
+BAL,1,outage,1.0,Oil_level,0.9999999999999999,True
+BAL,1,outage,1.0,Oil_temperature,-0.39999999999999997,True
+BAL,1,outage,1.0,Pressure_switch,0.9999999999999999,True
+BAL,1,outage,1.0,Reservoirs,0.19999999999999998,True
+BAL,1,outage,1.0,TP2,0.6,True
+BAL,1,outage,1.0,TP3,0.6,True
+BAL,1,outage,1.0,Towers,0.9999999999999999,True
+BAL,1,partial,-2.0,DV_pressure,0.19999999999999998,True
+BAL,1,partial,-2.0,H1,0.39999999999999997,True
+BAL,1,partial,-2.0,Motor_current,0.39999999999999997,True
+BAL,1,partial,-2.0,Oil_temperature,0.6,True
+BAL,1,partial,-2.0,Reservoirs,0.19999999999999998,True
+BAL,1,partial,-2.0,TP2,0.19999999999999998,True
+BAL,1,partial,-2.0,TP3,0.6,True
+BAL,1,partial,-1.0,DV_pressure,-0.19999999999999998,True
+BAL,1,partial,-1.0,H1,0.39999999999999997,True
+BAL,1,partial,-1.0,Motor_current,0.39999999999999997,True
+BAL,1,partial,-1.0,Oil_temperature,-0.19999999999999998,True
+BAL,1,partial,-1.0,Reservoirs,0.19999999999999998,True
+BAL,1,partial,-1.0,TP2,0.6,True
+BAL,1,partial,-1.0,TP3,0.6,True
+BAL,1,partial,1.0,DV_pressure,-0.39999999999999997,True
+BAL,1,partial,1.0,H1,0.0,True
+BAL,1,partial,1.0,Motor_current,0.6,True
+BAL,1,partial,1.0,Oil_temperature,0.19999999999999998,True
+BAL,1,partial,1.0,Reservoirs,0.0,True
+BAL,1,partial,1.0,TP2,0.9999999999999999,True
+BAL,1,partial,1.0,TP3,0.39999999999999997,True
+BAL,1,partial,2.0,DV_pressure,0.19999999999999998,True
+BAL,1,partial,2.0,H1,-0.19999999999999998,True
+BAL,1,partial,2.0,Motor_current,0.6,True
+BAL,1,partial,2.0,Oil_temperature,0.0,True
+BAL,1,partial,2.0,Reservoirs,-0.19999999999999998,True
+BAL,1,partial,2.0,TP2,0.7999999999999999,True
+BAL,1,partial,2.0,TP3,0.19999999999999998,True
+BAL,1,positive,0.5,GLOBAL,0.0,True
+BAL,1,positive,1.0,GLOBAL,0.0,True
+BAL,1,positive,2.0,GLOBAL,-0.19999999999999998,True
+BAL,2,bitflip,0.05,GLOBAL,0.9999999999999999,True
+BAL,2,bitflip,0.1,GLOBAL,0.9999999999999999,True
+BAL,2,bitflip,0.2,GLOBAL,0.9999999999999999,True
+BAL,2,clean,0.0,GLOBAL,0.9999999999999999,True
+BAL,2,gain,-0.25,GLOBAL,0.0,True
+BAL,2,gain,-0.1,GLOBAL,0.6,True
+BAL,2,gain,0.1,GLOBAL,0.39999999999999997,True
+BAL,2,gain,0.25,GLOBAL,0.0,True
+BAL,2,mcar,0.1,GLOBAL,0.39999999999999997,True
+BAL,2,mcar,0.2,GLOBAL,0.39999999999999997,True
+BAL,2,mcar,0.3,GLOBAL,0.39999999999999997,True
+BAL,2,mcar,0.4,GLOBAL,0.39999999999999997,True
+BAL,2,mixed,0.5,GLOBAL,-0.19999999999999998,True
+BAL,2,mixed,1.0,GLOBAL,-0.6,True
+BAL,2,mixed,2.0,GLOBAL,0.19999999999999998,True
+BAL,2,negative,0.5,GLOBAL,-0.6,True
+BAL,2,negative,1.0,GLOBAL,-0.39999999999999997,True
+BAL,2,negative,2.0,GLOBAL,-0.6324555320336759,True
+BAL,2,noise,0.1,GLOBAL,-0.39999999999999997,True
+BAL,2,noise,0.25,GLOBAL,-0.6,True
+BAL,2,noise,0.5,GLOBAL,-0.6,True
+BAL,2,outage,1.0,COMP,0.9999999999999999,True
+BAL,2,outage,1.0,Caudal_impulses,0.9999999999999999,True
+BAL,2,outage,1.0,DV_eletric,0.7999999999999999,True
+BAL,2,outage,1.0,DV_pressure,0.39999999999999997,True
+BAL,2,outage,1.0,H1,0.6,True
+BAL,2,outage,1.0,MPG,0.9999999999999999,True
+BAL,2,outage,1.0,Motor_current,0.9999999999999999,True
+BAL,2,outage,1.0,Oil_level,0.9999999999999999,True
+BAL,2,outage,1.0,Oil_temperature,-0.39999999999999997,True
+BAL,2,outage,1.0,Pressure_switch,0.9999999999999999,True
+BAL,2,outage,1.0,Reservoirs,0.6,True
+BAL,2,outage,1.0,TP2,0.7999999999999999,True
+BAL,2,outage,1.0,TP3,0.0,True
+BAL,2,outage,1.0,Towers,0.9999999999999999,True
+BAL,2,partial,-2.0,DV_pressure,0.6,True
+BAL,2,partial,-2.0,H1,0.6,True
+BAL,2,partial,-2.0,Motor_current,0.39999999999999997,True
+BAL,2,partial,-2.0,Oil_temperature,0.9999999999999999,True
+BAL,2,partial,-2.0,Reservoirs,0.7999999999999999,True
+BAL,2,partial,-2.0,TP2,0.6,True
+BAL,2,partial,-2.0,TP3,0.7999999999999999,True
+BAL,2,partial,-1.0,DV_pressure,0.19999999999999998,True
+BAL,2,partial,-1.0,H1,0.6,True
+BAL,2,partial,-1.0,Motor_current,0.39999999999999997,True
+BAL,2,partial,-1.0,Oil_temperature,0.19999999999999998,True
+BAL,2,partial,-1.0,Reservoirs,0.7999999999999999,True
+BAL,2,partial,-1.0,TP2,0.7999999999999999,True
+BAL,2,partial,-1.0,TP3,0.6,True
+BAL,2,partial,1.0,DV_pressure,0.19999999999999998,True
+BAL,2,partial,1.0,H1,0.39999999999999997,True
+BAL,2,partial,1.0,Motor_current,0.7999999999999999,True
+BAL,2,partial,1.0,Oil_temperature,-0.10540925533894598,True
+BAL,2,partial,1.0,Reservoirs,0.9999999999999999,True
+BAL,2,partial,1.0,TP2,0.7999999999999999,True
+BAL,2,partial,1.0,TP3,0.19999999999999998,True
+BAL,2,partial,2.0,DV_pressure,0.0,True
+BAL,2,partial,2.0,H1,0.39999999999999997,True
+BAL,2,partial,2.0,Motor_current,0.7999999999999999,True
+BAL,2,partial,2.0,Oil_temperature,-0.6,True
+BAL,2,partial,2.0,Reservoirs,0.7999999999999999,True
+BAL,2,partial,2.0,TP2,0.6,True
+BAL,2,partial,2.0,TP3,0.0,True
+BAL,2,positive,0.5,GLOBAL,-0.19999999999999998,True
+BAL,2,positive,1.0,GLOBAL,-0.39999999999999997,True
+BAL,2,positive,2.0,GLOBAL,-0.6,True
+BAL,3,bitflip,0.05,GLOBAL,0.9999999999999999,True
+BAL,3,bitflip,0.1,GLOBAL,0.9999999999999999,True
+BAL,3,bitflip,0.2,GLOBAL,0.9999999999999999,True
+BAL,3,clean,0.0,GLOBAL,0.9999999999999999,True
+BAL,3,gain,-0.25,GLOBAL,0.6,True
+BAL,3,gain,-0.1,GLOBAL,0.19999999999999998,True
+BAL,3,gain,0.1,GLOBAL,0.19999999999999998,True
+BAL,3,gain,0.25,GLOBAL,-0.7999999999999999,True
+BAL,3,mcar,0.1,GLOBAL,0.0,True
+BAL,3,mcar,0.2,GLOBAL,-0.19999999999999998,True
+BAL,3,mcar,0.3,GLOBAL,-0.19999999999999998,True
+BAL,3,mcar,0.4,GLOBAL,-0.19999999999999998,True
+BAL,3,mixed,0.5,GLOBAL,-0.6,True
+BAL,3,mixed,1.0,GLOBAL,0.0,True
+BAL,3,mixed,2.0,GLOBAL,-0.39999999999999997,True
+BAL,3,negative,0.5,GLOBAL,-0.6,True
+BAL,3,negative,1.0,GLOBAL,-0.5976143046671968,True
+BAL,3,negative,2.0,GLOBAL,-0.6324555320336759,True
+BAL,3,noise,0.1,GLOBAL,-0.7999999999999999,True
+BAL,3,noise,0.25,GLOBAL,-0.6,True
+BAL,3,noise,0.5,GLOBAL,-0.39999999999999997,True
+BAL,3,outage,1.0,COMP,0.9999999999999999,True
+BAL,3,outage,1.0,Caudal_impulses,0.9999999999999999,True
+BAL,3,outage,1.0,DV_eletric,0.9999999999999999,True
+BAL,3,outage,1.0,DV_pressure,0.19999999999999998,True
+BAL,3,outage,1.0,H1,-0.19999999999999998,True
+BAL,3,outage,1.0,MPG,0.9999999999999999,True
+BAL,3,outage,1.0,Motor_current,0.7378647873726218,True
+BAL,3,outage,1.0,Oil_level,0.9999999999999999,True
+BAL,3,outage,1.0,Oil_temperature,-0.9999999999999999,True
+BAL,3,outage,1.0,Pressure_switch,0.9999999999999999,True
+BAL,3,outage,1.0,Reservoirs,0.9999999999999999,True
+BAL,3,outage,1.0,TP2,0.6,True
+BAL,3,outage,1.0,TP3,0.19999999999999998,True
+BAL,3,outage,1.0,Towers,0.9999999999999999,True
+BAL,3,partial,-2.0,DV_pressure,0.0,True
+BAL,3,partial,-2.0,H1,-0.19999999999999998,True
+BAL,3,partial,-2.0,Motor_current,0.19999999999999998,True
+BAL,3,partial,-2.0,Oil_temperature,0.39999999999999997,True
+BAL,3,partial,-2.0,Reservoirs,0.6,True
+BAL,3,partial,-2.0,TP2,0.39999999999999997,True
+BAL,3,partial,-2.0,TP3,-0.6,True
+BAL,3,partial,-1.0,DV_pressure,0.19999999999999998,True
+BAL,3,partial,-1.0,H1,0.0,True
+BAL,3,partial,-1.0,Motor_current,0.19999999999999998,True
+BAL,3,partial,-1.0,Oil_temperature,-0.39999999999999997,True
+BAL,3,partial,-1.0,Reservoirs,0.7999999999999999,True
+BAL,3,partial,-1.0,TP2,0.6,True
+BAL,3,partial,-1.0,TP3,-0.19999999999999998,True
+BAL,3,partial,1.0,DV_pressure,-0.39999999999999997,True
+BAL,3,partial,1.0,H1,-0.19999999999999998,True
+BAL,3,partial,1.0,Motor_current,0.39999999999999997,True
+BAL,3,partial,1.0,Oil_temperature,-0.19999999999999998,True
+BAL,3,partial,1.0,Reservoirs,0.6,True
+BAL,3,partial,1.0,TP2,0.39999999999999997,True
+BAL,3,partial,1.0,TP3,-0.39999999999999997,True
+BAL,3,partial,2.0,DV_pressure,-0.19999999999999998,True
+BAL,3,partial,2.0,H1,0.19999999999999998,True
+BAL,3,partial,2.0,Motor_current,0.19999999999999998,True
+BAL,3,partial,2.0,Oil_temperature,-0.19999999999999998,True
+BAL,3,partial,2.0,Reservoirs,0.39999999999999997,True
+BAL,3,partial,2.0,TP2,0.39999999999999997,True
+BAL,3,partial,2.0,TP3,-0.39999999999999997,True
+BAL,3,positive,0.5,GLOBAL,-0.19999999999999998,True
+BAL,3,positive,1.0,GLOBAL,-0.6,True
+BAL,3,positive,2.0,GLOBAL,-0.6,True
+BAL,4,bitflip,0.05,GLOBAL,0.9999999999999999,True
+BAL,4,bitflip,0.1,GLOBAL,0.7999999999999999,True
+BAL,4,bitflip,0.2,GLOBAL,0.6,True
+BAL,4,clean,0.0,GLOBAL,0.9999999999999999,True
+BAL,4,gain,-0.25,GLOBAL,0.9999999999999999,True
+BAL,4,gain,-0.1,GLOBAL,0.19999999999999998,True
+BAL,4,gain,0.1,GLOBAL,0.39999999999999997,True
+BAL,4,gain,0.25,GLOBAL,-0.7999999999999999,True
+BAL,4,mcar,0.1,GLOBAL,0.0,True
+BAL,4,mcar,0.2,GLOBAL,0.0,True
+BAL,4,mcar,0.3,GLOBAL,0.0,True
+BAL,4,mcar,0.4,GLOBAL,0.0,True
+BAL,4,mixed,0.5,GLOBAL,-0.6,True
+BAL,4,mixed,1.0,GLOBAL,-0.39999999999999997,True
+BAL,4,mixed,2.0,GLOBAL,,False
+BAL,4,negative,0.5,GLOBAL,-0.7999999999999999,True
+BAL,4,negative,1.0,GLOBAL,-0.6,True
+BAL,4,negative,2.0,GLOBAL,-0.6324555320336759,True
+BAL,4,noise,0.1,GLOBAL,-0.6,True
+BAL,4,noise,0.25,GLOBAL,-0.6,True
+BAL,4,noise,0.5,GLOBAL,-0.7999999999999999,True
+BAL,4,outage,1.0,COMP,0.9999999999999999,True
+BAL,4,outage,1.0,Caudal_impulses,0.9999999999999999,True
+BAL,4,outage,1.0,DV_eletric,0.9999999999999999,True
+BAL,4,outage,1.0,DV_pressure,0.19999999999999998,True
+BAL,4,outage,1.0,H1,0.19999999999999998,True
+BAL,4,outage,1.0,MPG,0.9999999999999999,True
+BAL,4,outage,1.0,Motor_current,0.9999999999999999,True
+BAL,4,outage,1.0,Oil_level,0.9999999999999999,True
+BAL,4,outage,1.0,Oil_temperature,-0.6,True
+BAL,4,outage,1.0,Pressure_switch,0.9999999999999999,True
+BAL,4,outage,1.0,Reservoirs,0.6,True
+BAL,4,outage,1.0,TP2,0.39999999999999997,True
+BAL,4,outage,1.0,TP3,0.39999999999999997,True
+BAL,4,outage,1.0,Towers,0.9999999999999999,True
+BAL,4,partial,-2.0,DV_pressure,-0.19999999999999998,True
+BAL,4,partial,-2.0,H1,0.19999999999999998,True
+BAL,4,partial,-2.0,Motor_current,0.19999999999999998,True
+BAL,4,partial,-2.0,Oil_temperature,0.0,True
+BAL,4,partial,-2.0,Reservoirs,0.6,True
+BAL,4,partial,-2.0,TP2,0.39999999999999997,True
+BAL,4,partial,-2.0,TP3,0.19999999999999998,True
+BAL,4,partial,-1.0,DV_pressure,0.39999999999999997,True
+BAL,4,partial,-1.0,H1,0.19999999999999998,True
+BAL,4,partial,-1.0,Motor_current,0.19999999999999998,True
+BAL,4,partial,-1.0,Oil_temperature,-0.19999999999999998,True
+BAL,4,partial,-1.0,Reservoirs,0.6,True
+BAL,4,partial,-1.0,TP2,0.39999999999999997,True
+BAL,4,partial,-1.0,TP3,0.39999999999999997,True
+BAL,4,partial,1.0,DV_pressure,-0.7999999999999999,True
+BAL,4,partial,1.0,H1,0.39999999999999997,True
+BAL,4,partial,1.0,Motor_current,0.19999999999999998,True
+BAL,4,partial,1.0,Oil_temperature,0.6,True
+BAL,4,partial,1.0,Reservoirs,0.0,True
+BAL,4,partial,1.0,TP2,0.19999999999999998,True
+BAL,4,partial,1.0,TP3,-0.6,True
+BAL,4,partial,2.0,DV_pressure,-0.6,True
+BAL,4,partial,2.0,H1,0.7999999999999999,True
+BAL,4,partial,2.0,Motor_current,0.19999999999999998,True
+BAL,4,partial,2.0,Oil_temperature,0.6,True
+BAL,4,partial,2.0,Reservoirs,0.0,True
+BAL,4,partial,2.0,TP2,0.0,True
+BAL,4,partial,2.0,TP3,-0.6,True
+BAL,4,positive,0.5,GLOBAL,-0.39999999999999997,True
+BAL,4,positive,1.0,GLOBAL,-0.6,True
+BAL,4,positive,2.0,GLOBAL,-0.7999999999999999,True
+BAL,5,bitflip,0.05,GLOBAL,0.9999999999999999,True
+BAL,5,bitflip,0.1,GLOBAL,0.9999999999999999,True
+BAL,5,bitflip,0.2,GLOBAL,0.9999999999999999,True
+BAL,5,clean,0.0,GLOBAL,0.9999999999999999,True
+BAL,5,gain,-0.25,GLOBAL,0.39999999999999997,True
+BAL,5,gain,-0.1,GLOBAL,0.6,True
+BAL,5,gain,0.1,GLOBAL,0.7999999999999999,True
+BAL,5,gain,0.25,GLOBAL,0.0,True
+BAL,5,mcar,0.1,GLOBAL,0.6,True
+BAL,5,mcar,0.2,GLOBAL,0.6,True
+BAL,5,mcar,0.3,GLOBAL,0.6,True
+BAL,5,mcar,0.4,GLOBAL,0.39999999999999997,True
+BAL,5,mixed,0.5,GLOBAL,0.0,True
+BAL,5,mixed,1.0,GLOBAL,0.19999999999999998,True
+BAL,5,mixed,2.0,GLOBAL,0.0,True
+BAL,5,negative,0.5,GLOBAL,-0.19999999999999998,True
+BAL,5,negative,1.0,GLOBAL,-0.19999999999999998,True
+BAL,5,negative,2.0,GLOBAL,-0.35856858280031806,True
+BAL,5,noise,0.1,GLOBAL,-0.39999999999999997,True
+BAL,5,noise,0.25,GLOBAL,-0.19999999999999998,True
+BAL,5,noise,0.5,GLOBAL,-0.19999999999999998,True
+BAL,5,outage,1.0,COMP,0.9999999999999999,True
+BAL,5,outage,1.0,Caudal_impulses,0.9999999999999999,True
+BAL,5,outage,1.0,DV_eletric,0.9999999999999999,True
+BAL,5,outage,1.0,DV_pressure,0.6,True
+BAL,5,outage,1.0,H1,-0.19999999999999998,True
+BAL,5,outage,1.0,MPG,0.9999999999999999,True
+BAL,5,outage,1.0,Motor_current,0.7999999999999999,True
+BAL,5,outage,1.0,Oil_level,0.9999999999999999,True
+BAL,5,outage,1.0,Oil_temperature,-0.7999999999999999,True
+BAL,5,outage,1.0,Pressure_switch,0.9999999999999999,True
+BAL,5,outage,1.0,Reservoirs,0.39999999999999997,True
+BAL,5,outage,1.0,TP2,0.6,True
+BAL,5,outage,1.0,TP3,0.19999999999999998,True
+BAL,5,outage,1.0,Towers,0.9999999999999999,True
+BAL,5,partial,-2.0,DV_pressure,0.39999999999999997,True
+BAL,5,partial,-2.0,H1,0.7378647873726218,True
+BAL,5,partial,-2.0,Motor_current,0.6,True
+BAL,5,partial,-2.0,Oil_temperature,0.5270462766947298,True
+BAL,5,partial,-2.0,Reservoirs,0.6,True
+BAL,5,partial,-2.0,TP2,0.6,True
+BAL,5,partial,-2.0,TP3,-0.39999999999999997,True
+BAL,5,partial,-1.0,DV_pressure,0.0,True
+BAL,5,partial,-1.0,H1,0.7378647873726218,True
+BAL,5,partial,-1.0,Motor_current,0.6,True
+BAL,5,partial,-1.0,Oil_temperature,-0.19999999999999998,True
+BAL,5,partial,-1.0,Reservoirs,0.39999999999999997,True
+BAL,5,partial,-1.0,TP2,0.7999999999999999,True
+BAL,5,partial,-1.0,TP3,0.39999999999999997,True
+BAL,5,partial,1.0,DV_pressure,-0.39999999999999997,True
+BAL,5,partial,1.0,H1,0.31622776601683794,True
+BAL,5,partial,1.0,Motor_current,0.39999999999999997,True
+BAL,5,partial,1.0,Oil_temperature,-0.39999999999999997,True
+BAL,5,partial,1.0,Reservoirs,0.0,True
+BAL,5,partial,1.0,TP2,0.6,True
+BAL,5,partial,1.0,TP3,0.19999999999999998,True
+BAL,5,partial,2.0,DV_pressure,0.19999999999999998,True
+BAL,5,partial,2.0,H1,0.6,True
+BAL,5,partial,2.0,Motor_current,0.19999999999999998,True
+BAL,5,partial,2.0,Oil_temperature,-0.39999999999999997,True
+BAL,5,partial,2.0,Reservoirs,0.0,True
+BAL,5,partial,2.0,TP2,0.6,True
+BAL,5,partial,2.0,TP3,0.0,True
+BAL,5,positive,0.5,GLOBAL,0.0,True
+BAL,5,positive,1.0,GLOBAL,-0.19999999999999998,True
+BAL,5,positive,2.0,GLOBAL,-0.39999999999999997,True
+AI,1,clean,0.0,GLOBAL,0.9999999999999999,True
+AI,1,gain,-0.25,GLOBAL,-0.6,True
+AI,1,gain,-0.1,GLOBAL,0.0,True
+AI,1,gain,0.1,GLOBAL,0.19999999999999998,True
+AI,1,gain,0.25,GLOBAL,0.6,True
+AI,1,mcar,0.1,GLOBAL,0.7378647873726218,True
+AI,1,mcar,0.2,GLOBAL,0.7999999999999999,True
+AI,1,mcar,0.3,GLOBAL,0.7999999999999999,True
+AI,1,mcar,0.4,GLOBAL,0.6,True
+AI,1,mixed,0.5,GLOBAL,0.9999999999999999,True
+AI,1,mixed,1.0,GLOBAL,0.19999999999999998,True
+AI,1,mixed,2.0,GLOBAL,-0.39999999999999997,True
+AI,1,negative,0.5,GLOBAL,0.19999999999999998,True
+AI,1,negative,1.0,GLOBAL,-0.39999999999999997,True
+AI,1,negative,2.0,GLOBAL,-0.4472135954999579,True
+AI,1,noise,0.1,GLOBAL,0.9999999999999999,True
+AI,1,noise,0.25,GLOBAL,0.9999999999999999,True
+AI,1,noise,0.5,GLOBAL,0.39999999999999997,True
+AI,1,outage,1.0,Air temperature [K],0.39999999999999997,True
+AI,1,outage,1.0,Process temperature [K],0.19999999999999998,True
+AI,1,outage,1.0,Rotational speed [rpm],0.19999999999999998,True
+AI,1,outage,1.0,Tool wear [min],0.7999999999999999,True
+AI,1,outage,1.0,Torque [Nm],0.7999999999999999,True
+AI,1,partial,-2.0,Air temperature [K],0.6,True
+AI,1,partial,-2.0,Process temperature [K],0.0,True
+AI,1,partial,-2.0,Rotational speed [rpm],0.0,True
+AI,1,partial,-2.0,Tool wear [min],0.39999999999999997,True
+AI,1,partial,-2.0,Torque [Nm],0.39999999999999997,True
+AI,1,partial,-1.0,Air temperature [K],0.6,True
+AI,1,partial,-1.0,Process temperature [K],0.39999999999999997,True
+AI,1,partial,-1.0,Rotational speed [rpm],-0.39999999999999997,True
+AI,1,partial,-1.0,Tool wear [min],0.6,True
+AI,1,partial,-1.0,Torque [Nm],0.39999999999999997,True
+AI,1,partial,1.0,Air temperature [K],0.6,True
+AI,1,partial,1.0,Process temperature [K],0.0,True
+AI,1,partial,1.0,Rotational speed [rpm],0.39999999999999997,True
+AI,1,partial,1.0,Tool wear [min],0.19999999999999998,True
+AI,1,partial,1.0,Torque [Nm],0.39999999999999997,True
+AI,1,partial,2.0,Air temperature [K],0.19999999999999998,True
+AI,1,partial,2.0,Process temperature [K],0.19999999999999998,True
+AI,1,partial,2.0,Rotational speed [rpm],0.6,True
+AI,1,partial,2.0,Tool wear [min],0.0,True
+AI,1,partial,2.0,Torque [Nm],0.19999999999999998,True
+AI,1,positive,0.5,GLOBAL,0.6,True
+AI,1,positive,1.0,GLOBAL,0.7999999999999999,True
+AI,1,positive,2.0,GLOBAL,0.7999999999999999,True
+AI,2,clean,0.0,GLOBAL,0.9999999999999999,True
+AI,2,gain,-0.25,GLOBAL,-0.10540925533894598,True
+AI,2,gain,-0.1,GLOBAL,0.6,True
+AI,2,gain,0.1,GLOBAL,0.7999999999999999,True
+AI,2,gain,0.25,GLOBAL,0.9999999999999999,True
+AI,2,mcar,0.1,GLOBAL,0.9999999999999999,True
+AI,2,mcar,0.2,GLOBAL,0.7999999999999999,True
+AI,2,mcar,0.3,GLOBAL,0.19999999999999998,True
+AI,2,mcar,0.4,GLOBAL,0.6,True
+AI,2,mixed,0.5,GLOBAL,0.0,True
+AI,2,mixed,1.0,GLOBAL,-0.39999999999999997,True
+AI,2,mixed,2.0,GLOBAL,0.6,True
+AI,2,negative,0.5,GLOBAL,0.6,True
+AI,2,negative,1.0,GLOBAL,0.39999999999999997,True
+AI,2,negative,2.0,GLOBAL,0.19999999999999998,True
+AI,2,noise,0.1,GLOBAL,0.9999999999999999,True
+AI,2,noise,0.25,GLOBAL,0.6,True
+AI,2,noise,0.5,GLOBAL,0.7999999999999999,True
+AI,2,outage,1.0,Air temperature [K],0.19999999999999998,True
+AI,2,outage,1.0,Process temperature [K],0.6,True
+AI,2,outage,1.0,Rotational speed [rpm],0.0,True
+AI,2,outage,1.0,Tool wear [min],0.39999999999999997,True
+AI,2,outage,1.0,Torque [Nm],0.39999999999999997,True
+AI,2,partial,-2.0,Air temperature [K],-0.19999999999999998,True
+AI,2,partial,-2.0,Process temperature [K],0.6,True
+AI,2,partial,-2.0,Rotational speed [rpm],0.7999999999999999,True
+AI,2,partial,-2.0,Tool wear [min],0.39999999999999997,True
+AI,2,partial,-2.0,Torque [Nm],0.39999999999999997,True
+AI,2,partial,-1.0,Air temperature [K],0.19999999999999998,True
+AI,2,partial,-1.0,Process temperature [K],0.7999999999999999,True
+AI,2,partial,-1.0,Rotational speed [rpm],0.7999999999999999,True
+AI,2,partial,-1.0,Tool wear [min],0.6,True
+AI,2,partial,-1.0,Torque [Nm],0.6,True
+AI,2,partial,1.0,Air temperature [K],0.9999999999999999,True
+AI,2,partial,1.0,Process temperature [K],0.19999999999999998,True
+AI,2,partial,1.0,Rotational speed [rpm],0.19999999999999998,True
+AI,2,partial,1.0,Tool wear [min],0.6,True
+AI,2,partial,1.0,Torque [Nm],0.6,True
+AI,2,partial,2.0,Air temperature [K],0.7999999999999999,True
+AI,2,partial,2.0,Process temperature [K],0.0,True
+AI,2,partial,2.0,Rotational speed [rpm],0.0,True
+AI,2,partial,2.0,Tool wear [min],0.19999999999999998,True
+AI,2,partial,2.0,Torque [Nm],0.19999999999999998,True
+AI,2,positive,0.5,GLOBAL,0.7999999999999999,True
+AI,2,positive,1.0,GLOBAL,0.39999999999999997,True
+AI,2,positive,2.0,GLOBAL,0.39999999999999997,True
+AI,3,clean,0.0,GLOBAL,0.9999999999999999,True
+AI,3,gain,-0.25,GLOBAL,-0.39999999999999997,True
+AI,3,gain,-0.1,GLOBAL,0.39999999999999997,True
+AI,3,gain,0.1,GLOBAL,0.7999999999999999,True
+AI,3,gain,0.25,GLOBAL,0.39999999999999997,True
+AI,3,mcar,0.1,GLOBAL,0.7999999999999999,True
+AI,3,mcar,0.2,GLOBAL,0.6,True
+AI,3,mcar,0.3,GLOBAL,0.19999999999999998,True
+AI,3,mcar,0.4,GLOBAL,0.6,True
+AI,3,mixed,0.5,GLOBAL,0.0,True
+AI,3,mixed,1.0,GLOBAL,0.0,True
+AI,3,mixed,2.0,GLOBAL,-0.6,True
+AI,3,negative,0.5,GLOBAL,-0.7999999999999999,True
+AI,3,negative,1.0,GLOBAL,0.39999999999999997,True
+AI,3,negative,2.0,GLOBAL,0.0,True
+AI,3,noise,0.1,GLOBAL,0.9999999999999999,True
+AI,3,noise,0.25,GLOBAL,0.6,True
+AI,3,noise,0.5,GLOBAL,0.6,True
+AI,3,outage,1.0,Air temperature [K],0.6,True
+AI,3,outage,1.0,Process temperature [K],0.6,True
+AI,3,outage,1.0,Rotational speed [rpm],0.7999999999999999,True
+AI,3,outage,1.0,Tool wear [min],0.39999999999999997,True
+AI,3,outage,1.0,Torque [Nm],0.19999999999999998,True
+AI,3,partial,-2.0,Air temperature [K],0.19999999999999998,True
+AI,3,partial,-2.0,Process temperature [K],0.19999999999999998,True
+AI,3,partial,-2.0,Rotational speed [rpm],0.6,True
+AI,3,partial,-2.0,Tool wear [min],0.19999999999999998,True
+AI,3,partial,-2.0,Torque [Nm],0.6,True
+AI,3,partial,-1.0,Air temperature [K],0.9999999999999999,True
+AI,3,partial,-1.0,Process temperature [K],0.39999999999999997,True
+AI,3,partial,-1.0,Rotational speed [rpm],0.6,True
+AI,3,partial,-1.0,Tool wear [min],0.39999999999999997,True
+AI,3,partial,-1.0,Torque [Nm],0.6,True
+AI,3,partial,1.0,Air temperature [K],0.39999999999999997,True
+AI,3,partial,1.0,Process temperature [K],0.39999999999999997,True
+AI,3,partial,1.0,Rotational speed [rpm],0.7999999999999999,True
+AI,3,partial,1.0,Tool wear [min],0.39999999999999997,True
+AI,3,partial,1.0,Torque [Nm],0.39999999999999997,True
+AI,3,partial,2.0,Air temperature [K],0.19999999999999998,True
+AI,3,partial,2.0,Process temperature [K],0.7999999999999999,True
+AI,3,partial,2.0,Rotational speed [rpm],0.39999999999999997,True
+AI,3,partial,2.0,Tool wear [min],0.0,True
+AI,3,partial,2.0,Torque [Nm],0.39999999999999997,True
+AI,3,positive,0.5,GLOBAL,0.9999999999999999,True
+AI,3,positive,1.0,GLOBAL,0.7999999999999999,True
+AI,3,positive,2.0,GLOBAL,0.9999999999999999,True
+AI,4,clean,0.0,GLOBAL,0.9999999999999999,True
+AI,4,gain,-0.25,GLOBAL,-0.6,True
+AI,4,gain,-0.1,GLOBAL,0.6,True
+AI,4,gain,0.1,GLOBAL,0.7999999999999999,True
+AI,4,gain,0.25,GLOBAL,0.6,True
+AI,4,mcar,0.1,GLOBAL,0.9999999999999999,True
+AI,4,mcar,0.2,GLOBAL,0.9999999999999999,True
+AI,4,mcar,0.3,GLOBAL,0.9999999999999999,True
+AI,4,mcar,0.4,GLOBAL,0.9999999999999999,True
+AI,4,mixed,0.5,GLOBAL,0.19999999999999998,True
+AI,4,mixed,1.0,GLOBAL,0.0,True
+AI,4,mixed,2.0,GLOBAL,-0.19999999999999998,True
+AI,4,negative,0.5,GLOBAL,-0.19999999999999998,True
+AI,4,negative,1.0,GLOBAL,0.0,True
+AI,4,negative,2.0,GLOBAL,0.19999999999999998,True
+AI,4,noise,0.1,GLOBAL,0.6,True
+AI,4,noise,0.25,GLOBAL,0.7999999999999999,True
+AI,4,noise,0.5,GLOBAL,0.19999999999999998,True
+AI,4,outage,1.0,Air temperature [K],0.9999999999999999,True
+AI,4,outage,1.0,Process temperature [K],0.9999999999999999,True
+AI,4,outage,1.0,Rotational speed [rpm],0.0,True
+AI,4,outage,1.0,Tool wear [min],0.7999999999999999,True
+AI,4,outage,1.0,Torque [Nm],0.6,True
+AI,4,partial,-2.0,Air temperature [K],0.7999999999999999,True
+AI,4,partial,-2.0,Process temperature [K],0.6,True
+AI,4,partial,-2.0,Rotational speed [rpm],0.6,True
+AI,4,partial,-2.0,Tool wear [min],0.19999999999999998,True
+AI,4,partial,-2.0,Torque [Nm],0.6,True
+AI,4,partial,-1.0,Air temperature [K],0.9999999999999999,True
+AI,4,partial,-1.0,Process temperature [K],0.7999999999999999,True
+AI,4,partial,-1.0,Rotational speed [rpm],0.6,True
+AI,4,partial,-1.0,Tool wear [min],0.6,True
+AI,4,partial,-1.0,Torque [Nm],0.39999999999999997,True
+AI,4,partial,1.0,Air temperature [K],0.7999999999999999,True
+AI,4,partial,1.0,Process temperature [K],0.6,True
+AI,4,partial,1.0,Rotational speed [rpm],0.0,True
+AI,4,partial,1.0,Tool wear [min],0.6,True
+AI,4,partial,1.0,Torque [Nm],0.9999999999999999,True
+AI,4,partial,2.0,Air temperature [K],0.39999999999999997,True
+AI,4,partial,2.0,Process temperature [K],0.7999999999999999,True
+AI,4,partial,2.0,Rotational speed [rpm],0.39999999999999997,True
+AI,4,partial,2.0,Tool wear [min],0.6,True
+AI,4,partial,2.0,Torque [Nm],0.19999999999999998,True
+AI,4,positive,0.5,GLOBAL,0.6,True
+AI,4,positive,1.0,GLOBAL,0.9999999999999999,True
+AI,4,positive,2.0,GLOBAL,0.39999999999999997,True
+AI,5,clean,0.0,GLOBAL,0.9999999999999999,True
+AI,5,gain,-0.25,GLOBAL,-0.4472135954999579,True
+AI,5,gain,-0.1,GLOBAL,0.39999999999999997,True
+AI,5,gain,0.1,GLOBAL,0.9999999999999999,True
+AI,5,gain,0.25,GLOBAL,0.7999999999999999,True
+AI,5,mcar,0.1,GLOBAL,0.6,True
+AI,5,mcar,0.2,GLOBAL,0.6,True
+AI,5,mcar,0.3,GLOBAL,0.7999999999999999,True
+AI,5,mcar,0.4,GLOBAL,0.6,True
+AI,5,mixed,0.5,GLOBAL,0.6,True
+AI,5,mixed,1.0,GLOBAL,-0.19999999999999998,True
+AI,5,mixed,2.0,GLOBAL,0.19999999999999998,True
+AI,5,negative,0.5,GLOBAL,0.0,True
+AI,5,negative,1.0,GLOBAL,0.19999999999999998,True
+AI,5,negative,2.0,GLOBAL,0.31622776601683794,True
+AI,5,noise,0.1,GLOBAL,0.7999999999999999,True
+AI,5,noise,0.25,GLOBAL,0.7999999999999999,True
+AI,5,noise,0.5,GLOBAL,0.31622776601683794,True
+AI,5,outage,1.0,Air temperature [K],0.39999999999999997,True
+AI,5,outage,1.0,Process temperature [K],0.7999999999999999,True
+AI,5,outage,1.0,Rotational speed [rpm],0.0,True
+AI,5,outage,1.0,Tool wear [min],0.7999999999999999,True
+AI,5,outage,1.0,Torque [Nm],0.7378647873726218,True
+AI,5,partial,-2.0,Air temperature [K],0.7999999999999999,True
+AI,5,partial,-2.0,Process temperature [K],0.7999999999999999,True
+AI,5,partial,-2.0,Rotational speed [rpm],0.0,True
+AI,5,partial,-2.0,Tool wear [min],0.6,True
+AI,5,partial,-2.0,Torque [Nm],0.6,True
+AI,5,partial,-1.0,Air temperature [K],0.7999999999999999,True
+AI,5,partial,-1.0,Process temperature [K],0.9999999999999999,True
+AI,5,partial,-1.0,Rotational speed [rpm],-0.19999999999999998,True
+AI,5,partial,-1.0,Tool wear [min],0.7999999999999999,True
+AI,5,partial,-1.0,Torque [Nm],0.39999999999999997,True
+AI,5,partial,1.0,Air temperature [K],0.6,True
+AI,5,partial,1.0,Process temperature [K],0.9486832980505137,True
+AI,5,partial,1.0,Rotational speed [rpm],0.6,True
+AI,5,partial,1.0,Tool wear [min],0.6,True
+AI,5,partial,1.0,Torque [Nm],0.6,True
+AI,5,partial,2.0,Air temperature [K],0.6,True
+AI,5,partial,2.0,Process temperature [K],0.7999999999999999,True
+AI,5,partial,2.0,Rotational speed [rpm],0.6,True
+AI,5,partial,2.0,Tool wear [min],0.19999999999999998,True
+AI,5,partial,2.0,Torque [Nm],0.19999999999999998,True
+AI,5,positive,0.5,GLOBAL,0.7999999999999999,True
+AI,5,positive,1.0,GLOBAL,0.6,True
+AI,5,positive,2.0,GLOBAL,0.6,True
+RIG,1,clean,0.0,GLOBAL,1.0,True
+RIG,1,gain,-0.25,GLOBAL,1.0,True
+RIG,1,gain,-0.1,GLOBAL,1.0,True
+RIG,1,gain,0.1,GLOBAL,0.3333333333333333,True
+RIG,1,gain,0.25,GLOBAL,0.3333333333333333,True
+RIG,1,mcar,0.1,GLOBAL,0.7559289460184544,True
+RIG,1,mcar,0.2,GLOBAL,0.7559289460184544,True
+RIG,1,mcar,0.3,GLOBAL,0.7559289460184544,True
+RIG,1,mcar,0.4,GLOBAL,0.7559289460184544,True
+RIG,1,mixed,0.5,GLOBAL,0.6666666666666666,True
+RIG,1,mixed,1.0,GLOBAL,0.25,True
+RIG,1,mixed,2.0,GLOBAL,0.4082482904638631,True
+RIG,1,negative,0.5,GLOBAL,,False
+RIG,1,negative,1.0,GLOBAL,,False
+RIG,1,negative,2.0,GLOBAL,,False
+RIG,1,noise,0.1,GLOBAL,-0.6324555320336759,True
+RIG,1,noise,0.25,GLOBAL,-0.6324555320336759,True
+RIG,1,noise,0.5,GLOBAL,0.0,True
+RIG,1,outage,1.0,EPS1,1.0,True
+RIG,1,outage,1.0,FS1,-0.7559289460184544,True
+RIG,1,outage,1.0,FS2,1.0,True
+RIG,1,outage,1.0,PS1,1.0,True
+RIG,1,outage,1.0,PS2,1.0,True
+RIG,1,outage,1.0,PS3,1.0,True
+RIG,1,outage,1.0,PS4,1.0,True
+RIG,1,outage,1.0,PS5,1.0,True
+RIG,1,outage,1.0,PS6,1.0,True
+RIG,1,outage,1.0,TS1,1.0,True
+RIG,1,outage,1.0,TS2,1.0,True
+RIG,1,outage,1.0,TS3,1.0,True
+RIG,1,outage,1.0,TS4,1.0,True
+RIG,1,outage,1.0,VS1,1.0,True
+RIG,1,partial,-2.0,EPS1,1.0,True
+RIG,1,partial,-2.0,FS1,0.25,True
+RIG,1,partial,-2.0,FS2,1.0,True
+RIG,1,partial,-2.0,PS1,1.0,True
+RIG,1,partial,-2.0,PS2,1.0,True
+RIG,1,partial,-2.0,PS3,1.0,True
+RIG,1,partial,-2.0,PS4,1.0,True
+RIG,1,partial,-2.0,PS5,1.0,True
+RIG,1,partial,-2.0,PS6,,False
+RIG,1,partial,-2.0,TS1,1.0,True
+RIG,1,partial,-2.0,TS2,1.0,True
+RIG,1,partial,-2.0,TS3,,False
+RIG,1,partial,-2.0,TS4,1.0,True
+RIG,1,partial,-2.0,VS1,-0.25,True
+RIG,1,partial,-1.0,EPS1,1.0,True
+RIG,1,partial,-1.0,FS1,0.25,True
+RIG,1,partial,-1.0,FS2,1.0,True
+RIG,1,partial,-1.0,PS1,1.0,True
+RIG,1,partial,-1.0,PS2,1.0,True
+RIG,1,partial,-1.0,PS3,1.0,True
+RIG,1,partial,-1.0,PS4,1.0,True
+RIG,1,partial,-1.0,PS5,1.0,True
+RIG,1,partial,-1.0,PS6,1.0,True
+RIG,1,partial,-1.0,TS1,1.0,True
+RIG,1,partial,-1.0,TS2,,False
+RIG,1,partial,-1.0,TS3,1.0,True
+RIG,1,partial,-1.0,TS4,1.0,True
+RIG,1,partial,-1.0,VS1,0.3779644730092272,True
+RIG,1,partial,1.0,EPS1,0.6666666666666666,True
+RIG,1,partial,1.0,FS1,0.6666666666666666,True
+RIG,1,partial,1.0,FS2,,False
+RIG,1,partial,1.0,PS1,0.7559289460184544,True
+RIG,1,partial,1.0,PS2,1.0,True
+RIG,1,partial,1.0,PS3,0.7559289460184544,True
+RIG,1,partial,1.0,PS4,,False
+RIG,1,partial,1.0,PS5,1.0,True
+RIG,1,partial,1.0,PS6,1.0,True
+RIG,1,partial,1.0,TS1,1.0,True
+RIG,1,partial,1.0,TS2,0.7559289460184544,True
+RIG,1,partial,1.0,TS3,1.0,True
+RIG,1,partial,1.0,TS4,1.0,True
+RIG,1,partial,1.0,VS1,1.0,True
+RIG,1,partial,2.0,EPS1,0.6666666666666666,True
+RIG,1,partial,2.0,FS1,0.6324555320336759,True
+RIG,1,partial,2.0,FS2,1.0,True
+RIG,1,partial,2.0,PS1,0.7559289460184544,True
+RIG,1,partial,2.0,PS2,1.0,True
+RIG,1,partial,2.0,PS3,0.7559289460184544,True
+RIG,1,partial,2.0,PS4,1.0,True
+RIG,1,partial,2.0,PS5,1.0,True
+RIG,1,partial,2.0,PS6,1.0,True
+RIG,1,partial,2.0,TS1,1.0,True
+RIG,1,partial,2.0,TS2,0.7559289460184544,True
+RIG,1,partial,2.0,TS3,1.0,True
+RIG,1,partial,2.0,TS4,1.0,True
+RIG,1,partial,2.0,VS1,1.0,True
+RIG,1,positive,0.5,GLOBAL,0.5,True
+RIG,1,positive,1.0,GLOBAL,0.5,True
+RIG,1,positive,2.0,GLOBAL,-0.16666666666666666,True
+RIG,2,clean,0.0,GLOBAL,0.9999999999999999,True
+RIG,2,gain,-0.25,GLOBAL,0.39999999999999997,True
+RIG,2,gain,-0.1,GLOBAL,0.7999999999999999,True
+RIG,2,gain,0.1,GLOBAL,0.19999999999999998,True
+RIG,2,gain,0.25,GLOBAL,0.19999999999999998,True
+RIG,2,mcar,0.1,GLOBAL,0.39999999999999997,True
+RIG,2,mcar,0.2,GLOBAL,0.0,True
+RIG,2,mcar,0.3,GLOBAL,-0.19999999999999998,True
+RIG,2,mcar,0.4,GLOBAL,-0.19999999999999998,True
+RIG,2,mixed,0.5,GLOBAL,0.5270462766947298,True
+RIG,2,mixed,1.0,GLOBAL,0.5163977794943223,True
+RIG,2,mixed,2.0,GLOBAL,0.11952286093343936,True
+RIG,2,negative,0.5,GLOBAL,0.6324555320336759,True
+RIG,2,negative,1.0,GLOBAL,0.7745966692414834,True
+RIG,2,negative,2.0,GLOBAL,0.0,True
+RIG,2,noise,0.1,GLOBAL,0.7999999999999999,True
+RIG,2,noise,0.25,GLOBAL,0.7999999999999999,True
+RIG,2,noise,0.5,GLOBAL,0.9999999999999999,True
+RIG,2,outage,1.0,EPS1,0.0,True
+RIG,2,outage,1.0,FS1,0.31622776601683794,True
+RIG,2,outage,1.0,FS2,0.9999999999999999,True
+RIG,2,outage,1.0,PS1,0.39999999999999997,True
+RIG,2,outage,1.0,PS2,0.19999999999999998,True
+RIG,2,outage,1.0,PS3,0.19999999999999998,True
+RIG,2,outage,1.0,PS4,0.6,True
+RIG,2,outage,1.0,PS5,0.6,True
+RIG,2,outage,1.0,PS6,0.9999999999999999,True
+RIG,2,outage,1.0,TS1,0.7378647873726218,True
+RIG,2,outage,1.0,TS2,0.19999999999999998,True
+RIG,2,outage,1.0,TS3,0.9999999999999999,True
+RIG,2,outage,1.0,TS4,0.6,True
+RIG,2,outage,1.0,VS1,0.7999999999999999,True
+RIG,2,partial,-2.0,EPS1,-0.39999999999999997,True
+RIG,2,partial,-2.0,FS1,0.19999999999999998,True
+RIG,2,partial,-2.0,FS2,0.9999999999999999,True
+RIG,2,partial,-2.0,PS1,0.39999999999999997,True
+RIG,2,partial,-2.0,PS2,0.19999999999999998,True
+RIG,2,partial,-2.0,PS3,0.39999999999999997,True
+RIG,2,partial,-2.0,PS4,0.39999999999999997,True
+RIG,2,partial,-2.0,PS5,0.19999999999999998,True
+RIG,2,partial,-2.0,PS6,0.39999999999999997,True
+RIG,2,partial,-2.0,TS1,0.9999999999999999,True
+RIG,2,partial,-2.0,TS2,0.19999999999999998,True
+RIG,2,partial,-2.0,TS3,0.9999999999999999,True
+RIG,2,partial,-2.0,TS4,0.9999999999999999,True
+RIG,2,partial,-2.0,VS1,0.6,True
+RIG,2,partial,-1.0,EPS1,0.0,True
+RIG,2,partial,-1.0,FS1,0.19999999999999998,True
+RIG,2,partial,-1.0,FS2,0.9999999999999999,True
+RIG,2,partial,-1.0,PS1,0.39999999999999997,True
+RIG,2,partial,-1.0,PS2,0.19999999999999998,True
+RIG,2,partial,-1.0,PS3,0.39999999999999997,True
+RIG,2,partial,-1.0,PS4,0.9486832980505137,True
+RIG,2,partial,-1.0,PS5,0.7999999999999999,True
+RIG,2,partial,-1.0,PS6,0.7999999999999999,True
+RIG,2,partial,-1.0,TS1,0.9999999999999999,True
+RIG,2,partial,-1.0,TS2,0.7999999999999999,True
+RIG,2,partial,-1.0,TS3,0.9999999999999999,True
+RIG,2,partial,-1.0,TS4,0.9999999999999999,True
+RIG,2,partial,-1.0,VS1,0.7999999999999999,True
+RIG,2,partial,1.0,EPS1,0.19999999999999998,True
+RIG,2,partial,1.0,FS1,-0.19999999999999998,True
+RIG,2,partial,1.0,FS2,0.7999999999999999,True
+RIG,2,partial,1.0,PS1,0.19999999999999998,True
+RIG,2,partial,1.0,PS2,0.39999999999999997,True
+RIG,2,partial,1.0,PS3,-0.19999999999999998,True
+RIG,2,partial,1.0,PS4,0.9999999999999999,True
+RIG,2,partial,1.0,PS5,0.9999999999999999,True
+RIG,2,partial,1.0,PS6,0.9999999999999999,True
+RIG,2,partial,1.0,TS1,0.7999999999999999,True
+RIG,2,partial,1.0,TS2,0.7999999999999999,True
+RIG,2,partial,1.0,TS3,0.9486832980505137,True
+RIG,2,partial,1.0,TS4,0.7999999999999999,True
+RIG,2,partial,1.0,VS1,0.6,True
+RIG,2,partial,2.0,EPS1,0.19999999999999998,True
+RIG,2,partial,2.0,FS1,-0.19999999999999998,True
+RIG,2,partial,2.0,FS2,0.7378647873726218,True
+RIG,2,partial,2.0,PS1,0.19999999999999998,True
+RIG,2,partial,2.0,PS2,0.39999999999999997,True
+RIG,2,partial,2.0,PS3,-0.19999999999999998,True
+RIG,2,partial,2.0,PS4,0.7999999999999999,True
+RIG,2,partial,2.0,PS5,0.7999999999999999,True
+RIG,2,partial,2.0,PS6,0.7999999999999999,True
+RIG,2,partial,2.0,TS1,0.7999999999999999,True
+RIG,2,partial,2.0,TS2,0.7999999999999999,True
+RIG,2,partial,2.0,TS3,0.6,True
+RIG,2,partial,2.0,TS4,0.6,True
+RIG,2,partial,2.0,VS1,0.7999999999999999,True
+RIG,2,positive,0.5,GLOBAL,0.0,True
+RIG,2,positive,1.0,GLOBAL,-0.22360679774997896,True
+RIG,2,positive,2.0,GLOBAL,,False
+RIG,3,clean,0.0,GLOBAL,1.0,True
+RIG,3,gain,-0.25,GLOBAL,-0.10540925533894596,True
+RIG,3,gain,-0.1,GLOBAL,0.4444444444444444,True
+RIG,3,gain,0.1,GLOBAL,-0.31622776601683794,True
+RIG,3,gain,0.25,GLOBAL,-0.5270462766947299,True
+RIG,3,mcar,0.1,GLOBAL,0.5270462766947299,True
+RIG,3,mcar,0.2,GLOBAL,0.4444444444444444,True
+RIG,3,mcar,0.3,GLOBAL,0.5270462766947299,True
+RIG,3,mcar,0.4,GLOBAL,0.7378647873726218,True
+RIG,3,mixed,0.5,GLOBAL,-0.8888888888888888,True
+RIG,3,mixed,1.0,GLOBAL,0.2222222222222222,True
+RIG,3,mixed,2.0,GLOBAL,0.2519763153394848,True
+RIG,3,negative,0.5,GLOBAL,0.0,True
+RIG,3,negative,1.0,GLOBAL,0.0,True
+RIG,3,negative,2.0,GLOBAL,0.5,True
+RIG,3,noise,0.1,GLOBAL,-0.5270462766947299,True
+RIG,3,noise,0.25,GLOBAL,-0.7378647873726218,True
+RIG,3,noise,0.5,GLOBAL,-0.7378647873726218,True
+RIG,3,outage,1.0,EPS1,0.9486832980505138,True
+RIG,3,outage,1.0,FS1,-0.6666666666666666,True
+RIG,3,outage,1.0,FS2,0.5555555555555556,True
+RIG,3,outage,1.0,PS1,0.5555555555555556,True
+RIG,3,outage,1.0,PS2,0.8888888888888888,True
+RIG,3,outage,1.0,PS3,0.4444444444444444,True
+RIG,3,outage,1.0,PS4,0.8819171036881969,True
+RIG,3,outage,1.0,PS5,0.6666666666666666,True
+RIG,3,outage,1.0,PS6,1.0,True
+RIG,3,outage,1.0,TS1,0.5555555555555556,True
+RIG,3,outage,1.0,TS2,0.9486832980505138,True
+RIG,3,outage,1.0,TS3,0.5555555555555556,True
+RIG,3,outage,1.0,TS4,0.5555555555555556,True
+RIG,3,outage,1.0,VS1,0.4444444444444444,True
+RIG,3,partial,-2.0,EPS1,0.31622776601683794,True
+RIG,3,partial,-2.0,FS1,0.5270462766947299,True
+RIG,3,partial,-2.0,FS2,0.7378647873726218,True
+RIG,3,partial,-2.0,PS1,0.5555555555555556,True
+RIG,3,partial,-2.0,PS2,0.9486832980505138,True
+RIG,3,partial,-2.0,PS3,1.0,True
+RIG,3,partial,-2.0,PS4,0.8819171036881969,True
+RIG,3,partial,-2.0,PS5,0.7378647873726218,True
+RIG,3,partial,-2.0,PS6,0.3333333333333333,True
+RIG,3,partial,-2.0,TS1,0.5555555555555556,True
+RIG,3,partial,-2.0,TS2,0.9486832980505138,True
+RIG,3,partial,-2.0,TS3,0.5555555555555556,True
+RIG,3,partial,-2.0,TS4,0.5555555555555556,True
+RIG,3,partial,-2.0,VS1,0.4444444444444444,True
+RIG,3,partial,-1.0,EPS1,0.31622776601683794,True
+RIG,3,partial,-1.0,FS1,0.5270462766947299,True
+RIG,3,partial,-1.0,FS2,0.7378647873726218,True
+RIG,3,partial,-1.0,PS1,0.5555555555555556,True
+RIG,3,partial,-1.0,PS2,0.9486832980505138,True
+RIG,3,partial,-1.0,PS3,1.0,True
+RIG,3,partial,-1.0,PS4,0.8819171036881969,True
+RIG,3,partial,-1.0,PS5,0.7378647873726218,True
+RIG,3,partial,-1.0,PS6,0.3333333333333333,True
+RIG,3,partial,-1.0,TS1,0.5555555555555556,True
+RIG,3,partial,-1.0,TS2,0.7378647873726218,True
+RIG,3,partial,-1.0,TS3,0.6666666666666666,True
+RIG,3,partial,-1.0,TS4,0.5555555555555556,True
+RIG,3,partial,-1.0,VS1,0.4444444444444444,True
+RIG,3,partial,1.0,EPS1,0.9486832980505138,True
+RIG,3,partial,1.0,FS1,0.31622776601683794,True
+RIG,3,partial,1.0,FS2,0.5555555555555556,True
+RIG,3,partial,1.0,PS1,0.10540925533894596,True
+RIG,3,partial,1.0,PS2,0.31622776601683794,True
+RIG,3,partial,1.0,PS3,0.31622776601683794,True
+RIG,3,partial,1.0,PS4,1.0,True
+RIG,3,partial,1.0,PS5,0.6666666666666666,True
+RIG,3,partial,1.0,PS6,0.5555555555555556,True
+RIG,3,partial,1.0,TS1,1.0,True
+RIG,3,partial,1.0,TS2,0.31622776601683794,True
+RIG,3,partial,1.0,TS3,1.0,True
+RIG,3,partial,1.0,TS4,0.6666666666666666,True
+RIG,3,partial,1.0,VS1,1.0,True
+RIG,3,partial,2.0,EPS1,0.9486832980505138,True
+RIG,3,partial,2.0,FS1,0.31622776601683794,True
+RIG,3,partial,2.0,FS2,0.5555555555555556,True
+RIG,3,partial,2.0,PS1,0.10540925533894596,True
+RIG,3,partial,2.0,PS2,0.31622776601683794,True
+RIG,3,partial,2.0,PS3,0.4444444444444444,True
+RIG,3,partial,2.0,PS4,1.0,True
+RIG,3,partial,2.0,PS5,0.6666666666666666,True
+RIG,3,partial,2.0,PS6,1.0,True
+RIG,3,partial,2.0,TS1,1.0,True
+RIG,3,partial,2.0,TS2,0.5270462766947299,True
+RIG,3,partial,2.0,TS3,1.0,True
+RIG,3,partial,2.0,TS4,0.6666666666666666,True
+RIG,3,partial,2.0,VS1,1.0,True
+RIG,3,positive,0.5,GLOBAL,0.2519763153394848,True
+RIG,3,positive,1.0,GLOBAL,0.0,True
+RIG,3,positive,2.0,GLOBAL,,False
+RIG,4,clean,0.0,GLOBAL,0.9999999999999999,True
+RIG,4,gain,-0.25,GLOBAL,0.19999999999999998,True
+RIG,4,gain,-0.1,GLOBAL,0.39999999999999997,True
+RIG,4,gain,0.1,GLOBAL,0.31622776601683794,True
+RIG,4,gain,0.25,GLOBAL,0.10540925533894598,True
+RIG,4,mcar,0.1,GLOBAL,0.6,True
+RIG,4,mcar,0.2,GLOBAL,0.39999999999999997,True
+RIG,4,mcar,0.3,GLOBAL,0.39999999999999997,True
+RIG,4,mcar,0.4,GLOBAL,0.5270462766947298,True
+RIG,4,mixed,0.5,GLOBAL,0.7745966692414834,True
+RIG,4,mixed,1.0,GLOBAL,0.4472135954999579,True
+RIG,4,mixed,2.0,GLOBAL,-0.11952286093343936,True
+RIG,4,negative,0.5,GLOBAL,0.7745966692414834,True
+RIG,4,negative,1.0,GLOBAL,0.7745966692414834,True
+RIG,4,negative,2.0,GLOBAL,0.31622776601683794,True
+RIG,4,noise,0.1,GLOBAL,0.19999999999999998,True
+RIG,4,noise,0.25,GLOBAL,0.19999999999999998,True
+RIG,4,noise,0.5,GLOBAL,0.19999999999999998,True
+RIG,4,outage,1.0,EPS1,0.6,True
+RIG,4,outage,1.0,FS1,0.0,True
+RIG,4,outage,1.0,FS2,0.9486832980505137,True
+RIG,4,outage,1.0,PS1,0.5270462766947298,True
+RIG,4,outage,1.0,PS2,0.5270462766947298,True
+RIG,4,outage,1.0,PS3,0.5270462766947298,True
+RIG,4,outage,1.0,PS4,0.6,True
+RIG,4,outage,1.0,PS5,0.7378647873726218,True
+RIG,4,outage,1.0,PS6,0.6,True
+RIG,4,outage,1.0,TS1,0.5270462766947298,True
+RIG,4,outage,1.0,TS2,0.0,True
+RIG,4,outage,1.0,TS3,0.5270462766947298,True
+RIG,4,outage,1.0,TS4,0.9486832980505137,True
+RIG,4,outage,1.0,VS1,0.9486832980505137,True
+RIG,4,partial,-2.0,EPS1,0.39999999999999997,True
+RIG,4,partial,-2.0,FS1,0.0,True
+RIG,4,partial,-2.0,FS2,0.5270462766947298,True
+RIG,4,partial,-2.0,PS1,0.5270462766947298,True
+RIG,4,partial,-2.0,PS2,0.5270462766947298,True
+RIG,4,partial,-2.0,PS3,0.6,True
+RIG,4,partial,-2.0,PS4,0.6,True
+RIG,4,partial,-2.0,PS5,0.9999999999999999,True
+RIG,4,partial,-2.0,PS6,0.9999999999999999,True
+RIG,4,partial,-2.0,TS1,0.9486832980505137,True
+RIG,4,partial,-2.0,TS2,0.0,True
+RIG,4,partial,-2.0,TS3,0.5270462766947298,True
+RIG,4,partial,-2.0,TS4,0.9486832980505137,True
+RIG,4,partial,-2.0,VS1,0.5270462766947298,True
+RIG,4,partial,-1.0,EPS1,0.6,True
+RIG,4,partial,-1.0,FS1,0.0,True
+RIG,4,partial,-1.0,FS2,0.9486832980505137,True
+RIG,4,partial,-1.0,PS1,0.5270462766947298,True
+RIG,4,partial,-1.0,PS2,0.6,True
+RIG,4,partial,-1.0,PS3,0.6,True
+RIG,4,partial,-1.0,PS4,0.6,True
+RIG,4,partial,-1.0,PS5,0.9999999999999999,True
+RIG,4,partial,-1.0,PS6,0.9999999999999999,True
+RIG,4,partial,-1.0,TS1,0.9999999999999999,True
+RIG,4,partial,-1.0,TS2,0.10540925533894598,True
+RIG,4,partial,-1.0,TS3,0.9486832980505137,True
+RIG,4,partial,-1.0,TS4,0.9999999999999999,True
+RIG,4,partial,-1.0,VS1,0.5270462766947298,True
+RIG,4,partial,1.0,EPS1,0.6,True
+RIG,4,partial,1.0,FS1,0.6,True
+RIG,4,partial,1.0,FS2,0.9486832980505137,True
+RIG,4,partial,1.0,PS1,0.39999999999999997,True
+RIG,4,partial,1.0,PS2,0.39999999999999997,True
+RIG,4,partial,1.0,PS3,0.6,True
+RIG,4,partial,1.0,PS4,0.9486832980505137,True
+RIG,4,partial,1.0,PS5,0.9486832980505137,True
+RIG,4,partial,1.0,PS6,0.9486832980505137,True
+RIG,4,partial,1.0,TS1,0.5270462766947298,True
+RIG,4,partial,1.0,TS2,0.31622776601683794,True
+RIG,4,partial,1.0,TS3,0.5270462766947298,True
+RIG,4,partial,1.0,TS4,0.6,True
+RIG,4,partial,1.0,VS1,0.9486832980505137,True
+RIG,4,partial,2.0,EPS1,0.6,True
+RIG,4,partial,2.0,FS1,0.5270462766947298,True
+RIG,4,partial,2.0,FS2,0.9486832980505137,True
+RIG,4,partial,2.0,PS1,0.39999999999999997,True
+RIG,4,partial,2.0,PS2,0.39999999999999997,True
+RIG,4,partial,2.0,PS3,0.5270462766947298,True
+RIG,4,partial,2.0,PS4,0.5270462766947298,True
+RIG,4,partial,2.0,PS5,0.5270462766947298,True
+RIG,4,partial,2.0,PS6,0.39999999999999997,True
+RIG,4,partial,2.0,TS1,0.5270462766947298,True
+RIG,4,partial,2.0,TS2,0.31622776601683794,True
+RIG,4,partial,2.0,TS3,0.5270462766947298,True
+RIG,4,partial,2.0,TS4,0.6,True
+RIG,4,partial,2.0,VS1,0.9486832980505137,True
+RIG,4,positive,0.5,GLOBAL,0.7745966692414834,True
+RIG,4,positive,1.0,GLOBAL,0.7745966692414834,True
+RIG,4,positive,2.0,GLOBAL,,False
+RIG,5,clean,0.0,GLOBAL,0.9999999999999999,True
+RIG,5,gain,-0.25,GLOBAL,-0.2357022603955158,True
+RIG,5,gain,-0.1,GLOBAL,-0.8249579113843054,True
+RIG,5,gain,0.1,GLOBAL,0.0,True
+RIG,5,gain,0.25,GLOBAL,0.22360679774997894,True
+RIG,5,mcar,0.1,GLOBAL,0.22360679774997894,True
+RIG,5,mcar,0.2,GLOBAL,-0.22360679774997894,True
+RIG,5,mcar,0.3,GLOBAL,0.0,True
+RIG,5,mcar,0.4,GLOBAL,-0.22360679774997894,True
+RIG,5,mixed,0.5,GLOBAL,-0.22360679774997894,True
+RIG,5,mixed,1.0,GLOBAL,0.40089186286863654,True
+RIG,5,mixed,2.0,GLOBAL,-0.26726124191242434,True
+RIG,5,negative,0.5,GLOBAL,-0.7071067811865475,True
+RIG,5,negative,1.0,GLOBAL,-0.7071067811865475,True
+RIG,5,negative,2.0,GLOBAL,0.7071067811865475,True
+RIG,5,noise,0.1,GLOBAL,-0.22360679774997894,True
+RIG,5,noise,0.25,GLOBAL,0.0,True
+RIG,5,noise,0.5,GLOBAL,-0.22360679774997894,True
+RIG,5,outage,1.0,EPS1,0.7071067811865475,True
+RIG,5,outage,1.0,FS1,-0.44721359549995787,True
+RIG,5,outage,1.0,FS2,0.7071067811865475,True
+RIG,5,outage,1.0,PS1,0.7071067811865475,True
+RIG,5,outage,1.0,PS2,0.7071067811865475,True
+RIG,5,outage,1.0,PS3,0.2357022603955158,True
+RIG,5,outage,1.0,PS4,0.7071067811865475,True
+RIG,5,outage,1.0,PS5,0.9428090415820632,True
+RIG,5,outage,1.0,PS6,0.9428090415820632,True
+RIG,5,outage,1.0,TS1,0.8660254037844386,True
+RIG,5,outage,1.0,TS2,0.44721359549995787,True
+RIG,5,outage,1.0,TS3,0.8660254037844386,True
+RIG,5,outage,1.0,TS4,0.8660254037844386,True
+RIG,5,outage,1.0,VS1,0.9999999999999999,True
+RIG,5,partial,-2.0,EPS1,0.6708203932499368,True
+RIG,5,partial,-2.0,FS1,0.0,True
+RIG,5,partial,-2.0,FS2,0.7071067811865475,True
+RIG,5,partial,-2.0,PS1,0.7071067811865475,True
+RIG,5,partial,-2.0,PS2,0.7071067811865475,True
+RIG,5,partial,-2.0,PS3,0.7071067811865475,True
+RIG,5,partial,-2.0,PS4,0.7071067811865475,True
+RIG,5,partial,-2.0,PS5,0.7071067811865475,True
+RIG,5,partial,-2.0,PS6,0.7071067811865475,True
+RIG,5,partial,-2.0,TS1,0.9999999999999999,True
+RIG,5,partial,-2.0,TS2,0.44721359549995787,True
+RIG,5,partial,-2.0,TS3,0.9428090415820632,True
+RIG,5,partial,-2.0,TS4,0.9999999999999999,True
+RIG,5,partial,-2.0,VS1,0.9428090415820632,True
+RIG,5,partial,-1.0,EPS1,0.7071067811865475,True
+RIG,5,partial,-1.0,FS1,0.0,True
+RIG,5,partial,-1.0,FS2,0.7071067811865475,True
+RIG,5,partial,-1.0,PS1,0.44721359549995787,True
+RIG,5,partial,-1.0,PS2,0.7071067811865475,True
+RIG,5,partial,-1.0,PS3,0.7071067811865475,True
+RIG,5,partial,-1.0,PS4,0.9428090415820632,True
+RIG,5,partial,-1.0,PS5,0.9428090415820632,True
+RIG,5,partial,-1.0,PS6,0.9428090415820632,True
+RIG,5,partial,-1.0,TS1,0.9999999999999999,True
+RIG,5,partial,-1.0,TS2,0.44721359549995787,True
+RIG,5,partial,-1.0,TS3,0.9999999999999999,True
+RIG,5,partial,-1.0,TS4,0.9999999999999999,True
+RIG,5,partial,-1.0,VS1,0.9999999999999999,True
+RIG,5,partial,1.0,EPS1,0.44721359549995787,True
+RIG,5,partial,1.0,FS1,0.22360679774997894,True
+RIG,5,partial,1.0,FS2,0.7071067811865475,True
+RIG,5,partial,1.0,PS1,0.44721359549995787,True
+RIG,5,partial,1.0,PS2,0.44721359549995787,True
+RIG,5,partial,1.0,PS3,0.44721359549995787,True
+RIG,5,partial,1.0,PS4,0.9428090415820632,True
+RIG,5,partial,1.0,PS5,0.9428090415820632,True
+RIG,5,partial,1.0,PS6,0.9428090415820632,True
+RIG,5,partial,1.0,TS1,0.7216878364870322,True
+RIG,5,partial,1.0,TS2,-0.44721359549995787,True
+RIG,5,partial,1.0,TS3,0.7216878364870322,True
+RIG,5,partial,1.0,TS4,0.8660254037844386,True
+RIG,5,partial,1.0,VS1,0.5892556509887895,True
+RIG,5,partial,2.0,EPS1,0.44721359549995787,True
+RIG,5,partial,2.0,FS1,0.1178511301977579,True
+RIG,5,partial,2.0,FS2,0.7071067811865475,True
+RIG,5,partial,2.0,PS1,0.5892556509887895,True
+RIG,5,partial,2.0,PS2,0.44721359549995787,True
+RIG,5,partial,2.0,PS3,0.44721359549995787,True
+RIG,5,partial,2.0,PS4,0.7071067811865475,True
+RIG,5,partial,2.0,PS5,0.7071067811865475,True
+RIG,5,partial,2.0,PS6,0.7071067811865475,True
+RIG,5,partial,2.0,TS1,0.7216878364870322,True
+RIG,5,partial,2.0,TS2,-0.22360679774997894,True
+RIG,5,partial,2.0,TS3,0.6249999999999999,True
+RIG,5,partial,2.0,TS4,0.8660254037844386,True
+RIG,5,partial,2.0,VS1,0.8944271909999157,True
+RIG,5,positive,0.5,GLOBAL,-0.7071067811865475,True
+RIG,5,positive,1.0,GLOBAL,,False
+RIG,5,positive,2.0,GLOBAL,,False
