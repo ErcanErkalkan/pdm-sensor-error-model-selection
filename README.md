@@ -1,5 +1,7 @@
 # How sensor errors affect model selection for fault-state classification across operating conditions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460009.svg)](https://doi.org/10.5281/zenodo.25460009) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460008.svg)](https://doi.org/10.5281/zenodo.25460008)
+
 **Reproducibility Package (V4.1 · 20 December 2026)**  
 **Author:** Ercan Erkalkan, PhD — Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye ([ORCID: 0000-0001-9259-7112](https://orcid.org/0000-0001-9259-7112))  
 **Target Journal:** *Measurement* (Elsevier)

@@ -3,6 +3,7 @@ message: "If you use this code, protocol, or reproducibility archive, please cit
 title: "How sensor errors affect model selection for fault-state classification across operating conditions — Reproducibility Package"
 type: software
 version: "4.1.0"
+doi: "10.5281/zenodo.25460009"
 date-released: "2026-12-20"
 license: MIT
 repository-code: "https://github.com/ErcanErkalkan/pdm-sensor-error-model-selection"
