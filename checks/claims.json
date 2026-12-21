@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "compared_decisions": 4788,
-  "condition_keys": 1197,
-  "cited_references": 39,
-  "primary_noise_correlations": 6,
-  "physical_channel_rows": 112
-}

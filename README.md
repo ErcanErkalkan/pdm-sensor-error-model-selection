@@ -1,75 +1,54 @@
-# How sensor errors affect model selection for fault-state classification across operating conditions
+# Sensor Degradation, Missing-Value Handling and Model-Selection Regret in Industrial Fault-State Classification (Code & Experimental Results Archive)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460009.svg)](https://doi.org/10.5281/zenodo.25460009) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460008.svg)](https://doi.org/10.5281/zenodo.25460008)
+**Author:** Ercan Erkalkan, PhD (Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye; ORCID: `0000-0001-9259-7112`)  
+**Release:** `v5.0.0` (21 December 2026)  
+**Scope:** Executable experimental codebase, data-preparation and checksum provenance scripts, automated verification tests, and complete numerical experimental results (`04_RESULTS/`). Manuscript text, LaTeX sources, and journal submission documents are intentionally excluded from this repository.
 
-**Reproducibility Package (V4.1 · 20 December 2026)**  
-**Author:** Ercan Erkalkan, PhD — Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye ([ORCID: 0000-0001-9259-7112](https://orcid.org/0000-0001-9259-7112))  
-**Target Journal:** *Measurement* (Elsevier)
+## Archive Contents
+- `03_CODE/DATA_PREPARATION/`: Deterministic, idempotent OS-independent LF (`\n`) data reconstruction for UCI MetroPT-3 (`prepare.py`), UCI Condition Monitoring of Hydraulic Systems, SKAB pinned to commit `b2c0d46c2971dcbfe71e26087b6d231998bb91c2` (`prepare_skab.py`), and AI4I 2020.
+- `03_CODE/EXPERIMENTS/` & `03_CODE/ANALYSIS/`: Complete modular pipeline covering **1,274 core model fits** (`EXP-01` through `EXP-10`) plus **37 supplementary control/audit fits** (`EXP-11`, total **1,311 verified fits**):
+  - Frozen representation swaps vs. 58 retrained missing-value pipelines (`median`, `mean`, `native`, `median_ind`, `locf`, `iterative`, `abstain`) and exact pool-expansion decomposition (`R_ext = R_orig + G_fz`).
+  - Physical sensor distributions, `H1 -0.266 bar` support-violation and clipping/state/fixed-unit/$d_j$ sensitivity audits, F3-F4 operating-condition shift baselines, and the F4 `Caudal_impulses` constant digital channel control.
+  - Gap-aware temporal fault injection (6 placements x 5 durations, 10 min to 6 h), 14-channel simultaneous outage with LOCF staleness caps and abstention, and strictly causal online gap-resetting alarm confirmation.
+  - Probability calibration (4 mappings x 6 validation-only threshold rules, `B=10/15/20` reliability triples, exact predicted-label equivalence verification).
+  - Multi-seed uncertainty separation (10 training seeds x 20 common-random-number perturbation draws crossed two-way random-effects ANOVA + 10-seed frozen swap).
+  - Multi-system benchmarks: UCI Hydraulic Systems (144-group vs. non-target 48-group + stability stratification), 34-run SKAB water-circulation loop, and AI4I 2020.
+- `03_CODE/VISUALIZATION/`: Deterministic matplotlib scripts (`figures.py`, `graphical.py`) regenerating all plots directly from `04_RESULTS/`.
+- `03_CODE/VALIDATION/` & `03_CODE/TESTS/`: Single-command driver (`build.py`), invariant verification (`verify.py`), clean-directory rerun harness (`fresh_rerun_check.py`), and standalone `pytest` unit test suite (`test_v5_suite.py`).
+- `04_RESULTS/`: Complete verified CSV/JSON result ledgers and machine-readable evidence ledger (`V5_EVIDENCE_LEDGER.json`).
+- `00_CURRENT_STATE/V5_EXPERIMENT_STATUS.csv`: Execution log and module-by-module fit inventory.
+- `02_DATA/`: Dataset provenance (`DATA_PROVENANCE.md`), upstream licenses (`LICENSE_DATA.md`), and raw download instructions (`RAW_DATA_INSTRUCTIONS.md`).
 
----
-
-## Overview
-
-This repository provides the complete deterministic code, provenance records, partition checksums, per-realization result ledgers, verification checks, and LaTeX manuscript sources accompanying the study:
-
-> **How sensor errors affect model selection for fault-state classification across operating conditions**
-
-The study pairs absolute classification performance (MCC, recall, FPR, Brier score, uniform/adaptive ECE) with **Prospective Selection Regret (PSR)** across a shared 10-candidate pool (LR, RF, XGBoost, LightGBM, CatBoost — each in plain and perturbation-augmented regimes) and four frozen selection policies (`PC`, `PM`, `AC`, `AM`) over **17 disjoint four-role splits** (`fit < calibration < validation < test`):
-
-| ID | Dataset / System | Splits | Perturbed settings / split |
-| :--- | :--- | ---: | ---: |
-| `TIME` | Full MetroPT-3 railway compressor (1,516,948 rows), chronological forward tests **F3** and **F4** | 2 | 90 (14 families) |
-| `RIG` | UCI Condition Monitoring of Hydraulic Systems (2,205 cycles, 144 operating-setting groups) | 5 | 90 (8 families) |
-| `AI` | AI4I 2020 synthetic manufacturing dataset (10,000 rows) | 5 | 45 (8 families) |
-| `BAL` | Balanced MetroPT-3 derivative (59,445 rows, verified row-by-row against UCI source) | 5 | 65 (9 families) |
-
-## Quick Verification (`--reports-only`)
-
-To verify all SHA-256 input/result checksums (`MANIFEST.sha256`), regenerate all tables, figures, and the graphical abstract from the archived CSV ledgers, validate all numerical manuscript claims (`code/check_claims.py`), and compile `paper/main_measurement.pdf` with zero LaTeX/BibTeX warnings:
+## Quick Start
 
 ```bash
 python -m venv .venv
-# Linux/macOS: source .venv/bin/activate
-# Windows:     .venv\Scripts\activate
-python -m pip install -r requirements.txt
-python build.py --reports-only
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+# 1. Reconstruct checksummed public datasets (set V5_RAW_CACHE_DIR if offline) and verify all invariants + standalone tests:
+python 03_CODE/DATA_PREPARATION/prepare.py
+python 03_CODE/DATA_PREPARATION/prepare_skab.py
+python 03_CODE/VALIDATION/verify.py
+pytest -v -m "not release_acceptance" 03_CODE/TESTS/test_v5_suite.py
+
+# 2. Re-run aggregation, statistics, and deterministic plots from bundled 04_RESULTS/:
+python 03_CODE/VALIDATION/build.py --reports-only
+
+# 3. Full end-to-end reproduction from public UCI / SKAB archives:
+python 03_CODE/VALIDATION/build.py --full --workers 4
 ```
 
-*(Pass `--no-tex` if you only want to run checksum verification, figure/table regeneration, and claim assertions without compiling LaTeX.)*
+## Public Dataset Provenance
+1. **UCI MetroPT-3 Air Compressor Dataset:** https://doi.org/10.24432/C5VW3R (CC BY 4.0)
+2. **UCI Condition Monitoring of Hydraulic Systems:** https://doi.org/10.24432/C5CW21 (CC BY 4.0)
+3. **Skoltech Anomaly Benchmark (SKAB):** https://doi.org/10.34740/KAGGLE/DSV/1693952 (GPL-3.0, pinned commit `b2c0d46c2971dcbfe71e26087b6d231998bb91c2`)
+4. **UCI AI4I 2020 Predictive Maintenance Dataset:** https://doi.org/10.24432/C5HS5C (CC BY 4.0)
 
-## Full End-to-End Rebuild From Source Data
+## Versioning & Archival Integrity
+- Historical release `v4.1.0` remains preserved in Git history and on Zenodo at https://doi.org/10.5281/zenodo.25460009 (Concept DOI: https://doi.org/10.5281/zenodo.25460008).
+- Release `v5.0.0` archives only the updated experimental code, verification suite, data provenance, and numerical results (excluding manuscript files).
 
-To re-download the raw UCI MetroPT-3 (1.51M rows) and UCI Hydraulic Systems archives, verify their pinned SHA-256 digests, retrain all 170 candidates across all 17 splits, re-run all perturbations and audits, and rebuild the manuscript:
-
-```bash
-python build.py --workers 2
-```
-
-An independent clean-directory rerun of the V4 reference pipeline reproduced all **171 result files** and 4 LaTeX data tables byte for byte (`checks/fresh_run_comparison.json`).
-
-## Repository Structure
-
-```text
-├── build.py                # End-to-end or --reports-only deterministic build orchestrator
-├── requirements.txt        # Pinned Python dependencies (reference Linux Python 3.12.16)
-├── MANIFEST.sha256         # SHA-256 checksums for code, data, results, checks, and V4.1 paper
-├── CITATION.cff            # Citation metadata
-├── .zenodo.json            # Zenodo archival metadata
-├── LICENSE                 # MIT license for code; CC BY 4.0 attribution for UCI data
-├── code/                   # Preparation, experiment, aggregation, verification, and plotting scripts
-├── data/                   # Provenance, licenses, ai4i2020.csv, metropt_clean.csv, rig.csv, derivative_rows.txt
-├── results/                # Per-split ledgers (AI_1..5, BAL_1..5, RIG_1..5, TIME_3..4) & aggregated CSVs
-├── checks/                 # Automated audit outputs (verification.json, claims.json, fresh_run_comparison.json)
-├── paper/                  # V4.1 modular Elsevier (elsarticle) LaTeX sources, references.bib (39 refs), 5 vector PDFs
-└── submission/             # Graphical_Abstract.png
-```
-
-## Licensing & Data Attribution
-
-- **Code & scripts:** Released under the [MIT License](LICENSE).
-- **Source datasets:** Derived from public UCI Machine Learning Repository datasets distributed under **CC BY 4.0** (see [data/DATA_PROVENANCE.md](data/DATA_PROVENANCE.md) and [data/LICENSE_DATA.md](data/LICENSE_DATA.md)):
-  - MetroPT-3 (`10.24432/C5VW3R`)
-  - Condition Monitoring of Hydraulic Systems (`10.24432/C5CW21`)
-  - AI4I 2020 Predictive Maintenance Dataset (`10.24432/C5HS5C`)
-
-> **Disclaimer:** No trained model in this archive is approved for operational railway or industrial deployment. Imposed perturbations are controlled stress-test scenarios and do not estimate field sensor-error distributions or instrument calibration uncertainty.
+## License
+- Code and scripts: MIT License (`LICENSE`).
+- Datasets: Governed by original upstream licenses (`02_DATA/LICENSES/LICENSE_DATA.md`).

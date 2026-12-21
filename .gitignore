@@ -5,23 +5,17 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Large downloaded raw archives & transient caches (recreated by build.py)
-data/MetroPT3(AirCompressor).csv
-data/hyd.zip
-data/source.pkl
-data/download.zip
+# Reconstructed public benchmark datasets (recreated deterministically by prepare.py & prepare_skab.py)
+02_DATA/PROCESSED_DATA/rig_v5.csv
+02_DATA/PROCESSED_DATA/bal_v5.csv
+02_DATA/PROCESSED_DATA/skab_v5.csv
+02_DATA/PROCESSED_DATA/metropt_clean.csv
+02_DATA/PROCESSED_DATA/metropt_source.pkl
+02_DATA/PROCESSED_DATA/v5_data_manifest.json
+*.zip
 
-# LaTeX build intermediates & compiled PDF
-paper/*.aux
-paper/*.bbl
-paper/*.blg
-paper/*.log
-paper/*.out
-paper/*.spl
-paper/*.xdv
-paper/*.fls
-paper/*.fdb_latexmk
-paper/main_measurement.pdf
+# Generated figures (recreated deterministically by figures.py / graphical.py)
+05_FIGURES/
 
 # OS
 .DS_Store

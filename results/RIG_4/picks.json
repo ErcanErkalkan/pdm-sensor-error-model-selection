@@ -1,6 +1,0 @@
-{
-  "plain_clean": "plain_CAT",
-  "plain_minimax": "plain_LR",
-  "aug_clean": "aug_LGBM",
-  "aug_minimax": "aug_CAT"
-}
